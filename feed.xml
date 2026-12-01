@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/identity-live</link>
   <description>Signal for identity &amp; access leaders</description>
     <item>
+      <title>US defense of CLOUD Act puts digital ID procurement in focus</title>
+      <link>https://www.biometricupdate.com/202612/us-defense-of-cloud-act-puts-digital-id-procurement-in-focus</link>
+      <guid isPermaLink="false">identitybrief-951592dffdc96e52</guid>
+      <pubDate>Tue, 01 Dec 2026 17:36:29 +0000</pubDate>
+      <category>did</category>
+      <description>The US is defending the CLOUD Act as nations enhance digital sovereignty criteria in ID procurement. This affects American biometric and ID providing firms vying for international contracts. The catch: geopolitical tensions could create barriers for tech adoption in some regions.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Thailand and Japan explore cross-border digital credentials</title>
+      <link>https://www.biometricupdate.com/202612/thailand-and-japan-explore-cross-border-digital-credentials</link>
+      <guid isPermaLink="false">identitybrief-85d76c0937ce915f</guid>
+      <pubDate>Tue, 01 Dec 2026 13:37:56 +0000</pubDate>
+      <category>did</category>
+      <description>Thailand and Japan are exploring cross-border digital credentials, aiming to align on trust standards. This effort could pave the way for international use of credentials like driving permits. It’s a promising step, but shared standards and adoption are still hurdles.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Why the Service Desk Must Rethink Identity Verification</title>
+      <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
+      <guid isPermaLink="false">identitybrief-9a5a432d33b394a7</guid>
+      <pubDate>Tue, 01 Dec 2026 15:01:11 +0000</pubDate>
+      <category>fraud</category>
+      <description>Specops Software argues that AI voice cloning necessitates new service desk verification methods. Stronger identity verification helps mitigate deepfake impersonation risks in IT support. However, updates may require considerable process changes not all service desks can swiftly enact.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Data Zoo promotes IDV veteran Jon Jones to CEO</title>
+      <link>https://www.biometricupdate.com/202612/data-zoo-promotes-idv-veteran-jon-jones-to-ceo</link>
+      <guid isPermaLink="false">identitybrief-53d4de7a6c912e21</guid>
+      <pubDate>Tue, 01 Dec 2026 17:30:41 +0000</pubDate>
+      <category>fraud</category>
+      <description>Data Zoo, an Australian identity verification company, named Jon Jones as CEO. His experience with big industry players could accelerate their growth in biometric verification. It's specific to Data Zoo clients and affiliates, limiting direct impacts outside their customer base.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Italy’s digital wallet made available to citizens</title>
+      <link>https://identityweek.net/italys-digital-wallet-made-available-to-citizens/</link>
+      <guid isPermaLink="false">identitybrief-d33a7c3aebf4a51f</guid>
+      <pubDate>Tue, 01 Dec 2026 16:46:39 +0000</pubDate>
+      <category>did</category>
+      <description>Italy has launched a digital wallet for its citizens, storing documents legally. It's a significant move, simplifying document management and sharing. However, utility is limited to those within Italy and compatible with their public services app.
+
+— via Identity Week</description>
+    </item>
+    <item>
+      <title>Microsoft rolls out Entra ID MFA checks to block automated fraud</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</link>
+      <guid isPermaLink="false">identitybrief-6770e3b953933982</guid>
+      <pubDate>Tue, 01 Dec 2026 11:56:28 +0000</pubDate>
+      <category>fraud</category>
+      <description>Microsoft's Entra ID now includes checks to block fraud on accounts using telephony-based MFA. This step can help reduce automated attacks on identity systems significantly. The downside: it's primarily beneficial for Microsoft ecosystem users.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>easyDNS Data Breach Impacts Customer Information</title>
+      <link>https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</link>
+      <guid isPermaLink="false">identitybrief-25dcf0a62bcb34c6</guid>
+      <pubDate>Tue, 01 Dec 2026 13:37:38 +0000</pubDate>
+      <category>breach</category>
+      <description>easyDNS suffered a data breach exposing AWS keys and password hashes. For IAM teams, it's a reminder to rotate keys and audit use immediately. System updates are crucial but take time to implement, leaving gaps exposed.
+
+— via SecurityWeek</description>
+    </item>
+    <item>
+      <title>Raidiam named headline sponsor of the inaugural OpenID Well-Known Conference</title>
+      <link>https://openid.net/raidiam-named-headline-sponsor-of-the-inaugural-openid-well-known-conference/</link>
+      <guid isPermaLink="false">identitybrief-12b3aeb4aa8fd9c8</guid>
+      <pubDate>Tue, 01 Dec 2026 17:03:35 +0000</pubDate>
+      <category>auth</category>
+      <description>Raidiam is sponsoring the first OpenID Well-Known Conference set for February 2027. It's an important event for those focusing on trusted digital ecosystems and OpenID adoption. The catch: it targets a niche audience, mostly useful if you're already working with OpenID.
+
+— via OpenID Foundation</description>
+    </item>
+    <item>
+      <title>Mapping the Agentic AI Protocol Stack: A Land Grab in Progress.</title>
+      <link>https://blog.identity.foundation/mapping-the-agentic-ai-protocol-stack-a-land-grab-in-progress/</link>
+      <guid isPermaLink="false">identitybrief-77a329bc965140d8</guid>
+      <pubDate>Tue, 01 Dec 2026 16:38:34 +0000</pubDate>
+      <category>iam</category>
+      <description>Fraser Edwards writes on the Agentic AI Protocol Stack, mapping how various protocols compete for adoption in identity and payments. For identity professionals, it's a look at how AI can integrate and possibly transform identity infrastructures. Watch out: it's early days, and specific standards have yet to solidify.
+
+— via DIF</description>
+    </item>
+    <item>
+      <title>The State of ITDR: When AI Agents Join the Identity Fabric</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE02VmszOXRkelNjRmtNLW5sUmlwVmo2RjZDM21MMnJoVlZuUFN4bldQX3Q5NHlWX3JjVjNwb2ctTnlJd0RSZzRUNTVqX1hfejdNMDhyTm5KODF2VUlnbXVwblZjemg4QzVi?oc=5</link>
+      <guid isPermaLink="false">identitybrief-9be2278331890321</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <category>iam</category>
+      <description>KuppingerCole writes about AI's integration into ITDR during November's review of identity fabrics. Important for understanding AI’s transformational potential in identity and access frameworks. The research is premium and may not be practically accessible to all yet.
+
+— via KuppingerCole</description>
+    </item>
+    <item>
+      <title>Japan's largest power company JERA hacked, operations unaffected</title>
+      <link>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</link>
+      <guid isPermaLink="false">identitybrief-f5fdefde0bb059e2</guid>
+      <pubDate>Tue, 01 Dec 2026 14:18:36 +0000</pubDate>
+      <category>breach</category>
+      <description>Japan's JERA disclosed a data breach but reported no impact on operations. Identity teams should note the swift detection as a model for response. The catch: Details are scarce on how extensive the breach really was.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/</link>
+      <guid isPermaLink="false">identitybrief-d6110adfe1fcccbd</guid>
+      <pubDate>Tue, 01 Dec 2026 13:20:03 +0000</pubDate>
+      <category>iam</category>
+      <description>Spectro Cloud announced PaletteAI Agent Launchpad for secure AI deployments in isolated environments. This could help governed AI run without opening your systems to undue risks. It's in early preview, so it's still experimental for most use cases.
+
+— via Help Net Security</description>
+    </item>
+    <item>
+      <title>Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions</title>
+      <link>http://arxiv.org/abs/2611.41880v1</link>
+      <guid isPermaLink="false">identitybrief-2c2b03ec2c2c271c</guid>
+      <pubDate>Mon, 30 Nov 2026 18:51:09 +0000</pubDate>
+      <category>research</category>
+      <description>A new paper studies remote MCP endpoints' reaction to protocol revisions. For experts, it highlights how changes affect compatibility with legacy systems. But interpreting the data requires deep technical knowledge.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>eIDAS 2.0 Readiness Checklist: What Identity Teams Need To Know Now</title>
+      <link>https://www.jumio.com/eidas-2-0-readiness-checklist/</link>
+      <guid isPermaLink="false">identitybrief-a18ae9f7da62fd8b</guid>
+      <pubDate>Tue, 01 Dec 2026 13:43:05 +0000</pubDate>
+      <category>did</category>
+      <description>Jumio outlines steps for eIDAS 2.0, which mandates EU digital identity readiness by end-2026. Knowing regulations early helps avoid legal compliance headaches later. Primarily relevant to firms operating in or with the EU jurisdiction.
+
+— via Jumio</description>
+    </item>
+    <item>
       <title>Tanzania unveils next-generation national eID and NIDA wallet</title>
       <link>https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/</link>
       <guid isPermaLink="false">identitybrief-505e1d0ae40fed24</guid>
@@ -1362,145 +1502,5 @@
       <description>VMware vCenter has a critical flaw allowing authentication bypass. Immediate patching is necessary to prevent unauthorized access. The downside: systems on older versions might lack a straightforward upgrade path.
 
 — via CSO Online</description>
-    </item>
-    <item>
-      <title>Clayton Roth on agentic payments and keeping a human in the loop</title>
-      <link>https://liminal.co/articles/agentic-payments-clayton-roth-friday-five/</link>
-      <guid isPermaLink="false">identitybrief-6e3473a7748c09e7</guid>
-      <pubDate>Fri, 20 Nov 2026 11:30:26 +0000</pubDate>
-      <category>iam</category>
-      <description>Agentic payments mean AI can transact on your behalf within set limits. Organizations should prepare for related regulatory challenges. They're in their infancy, and policy guidelines are lagging behind technological advancements.
-
-— via Liminal</description>
-    </item>
-    <item>
-      <title>Windows 11 passkey bug cries failure after successful sign-in</title>
-      <link>https://www.theregister.com/security/2026/11/20/windows-11-passkey-bug-cries-failure-after-successful-sign-in/5311263</link>
-      <guid isPermaLink="false">identitybrief-b6f28c6c829ce1b8</guid>
-      <pubDate>Fri, 20 Nov 2026 11:09:44 +0000</pubDate>
-      <category>auth</category>
-      <description>A Windows 11 passkey bug is incorrectly reporting authentication failures. While an update is available, this highlights the need for user awareness and response protocols for authentication errors. The fix is available only for certain versions, so users must ensure their systems are up to date.
-
-— via The Register Security</description>
-    </item>
-    <item>
-      <title>TRACE-5G: Trust-Aware Runtime Attestation and Continuous Enforcement for 5G User Equipment</title>
-      <link>http://arxiv.org/abs/2611.25272v1</link>
-      <guid isPermaLink="false">identitybrief-1f83eb9835070251</guid>
-      <pubDate>Wed, 18 Nov 2026 23:04:36 +0000</pubDate>
-      <category>research</category>
-      <description>TRACE-5G proposes continuous runtime attestation for user equipment in 5G networks. This offers potential improvements in verifying device integrity beyond initial authentication. Keep in mind, it's a research proposal needing industry support for real-world application.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Malaysia's AI governance bill is coming: How to prepare your identity security program now</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVR6akhUTDYyRnB0YmI3bmxaWlpEZjEzRmVKbE81bXA4aGNPa08yRHZ4elV0TDZUeDZKMHUzeENyUkhrLUxhR2wzTjg3TzdfdEJDNVhfcVk4Uy1idG4xa2s3Ujd2MEtjNml1VlB5Unk3cXF2Nm4zdnVYNVdZQk9DcVBR?oc=5</link>
-      <guid isPermaLink="false">identitybrief-1d5cf97d75dbb59f</guid>
-      <pubDate>Fri, 20 Nov 2026 21:21:14 +0000</pubDate>
-      <category>iam</category>
-      <description>Malaysia is preparing for an AI governance bill affecting identity security. It's time to start adjusting identity programs to the upcoming regulations. However, details are still emerging, creating a landscape of uncertainty for compliance strategies.
-
-— via SailPoint</description>
-    </item>
-    <item>
-      <title>China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data</title>
-      <link>https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html</link>
-      <guid isPermaLink="false">identitybrief-dc6901c8a6d8ff52</guid>
-      <pubDate>Fri, 20 Nov 2026 09:38:15 +0000</pubDate>
-      <category>breach</category>
-      <description>China-linked hackers reportedly exploited a VMware vCenter zero-day flaw to gain admin access. This creates a significant risk as it involves authentication bypass in directories, possibly leading to wider system access. The flaw requires urgent patching, but it only affects users with outdated VMware vCenter installations.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>AI agent API security hasn’t caught up with agents already running in production</title>
-      <link>https://www.helpnetsecurity.com/2026/11/20/ai-agent-api-security-production/</link>
-      <guid isPermaLink="false">identitybrief-d3f93292594d13f0</guid>
-      <pubDate>Fri, 20 Nov 2026 05:30:11 +0000</pubDate>
-      <category>auth</category>
-      <description>AI agent API security lags behind as many companies run these agents without securing their keys. This oversight could lead to unauthorized access to sensitive systems and data. The challenge is reinforcing API security measures for existing systems that lack proper credential handling.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>Socure, WalletConnect tie verified identities to verified wallets before tokenized assets move</title>
-      <link>https://www.biometricupdate.com/202611/socure-walletconnect-tie-verified-identities-to-verified-wallets-before-tokenized-assets-move</link>
-      <guid isPermaLink="false">identitybrief-ad00229eb9cf31b2</guid>
-      <pubDate>Thu, 19 Nov 2026 18:49:55 +0000</pubDate>
-      <category>fraud</category>
-      <description>Socure and WalletConnect now link verified identities with verified wallets. This integration enhances customer verification in cryptocurrency transactions and reduces fraud. The solution's main limitation is its dependency on the adoption by financial services platforms.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>USCIS extends identity proofing contract as agency prepares transition to IBIS</title>
-      <link>https://www.biometricupdate.com/202611/uscis-extends-identity-proofing-contract-as-agency-prepares-transition-to-ibis</link>
-      <guid isPermaLink="false">identitybrief-9cc59a482a882ff0</guid>
-      <pubDate>Thu, 19 Nov 2026 19:31:49 +0000</pubDate>
-      <category>fraud</category>
-      <description>USCIS extends a contract to continue identity-proofing services during its transition to a new biometrics system. This move aims to maintain secure identity verification as they shift to the new IBIS program. The transition period prolongs reliance on existing solutions.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>youniqx opens testing environment for EU Digital Identity Wallets, relaunches MIA</title>
-      <link>https://www.biometricupdate.com/202611/youniqx-opens-testing-environment-for-eu-digital-identity-wallets-relaunches-mia</link>
-      <guid isPermaLink="false">identitybrief-bab00acb0d5f7476</guid>
-      <pubDate>Thu, 19 Nov 2026 19:30:51 +0000</pubDate>
-      <category>did</category>
-      <description>Youniqx opens a test environment for EU Digital Identity Wallets to help users prepare for new regulations. This sandbox lets developers and governments explore use cases for the coming identity wallet expectations. It's primarily beneficial for EU-region stakeholders at this initial stage.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>UK company directors adopt identity verification</title>
-      <link>https://identityweek.net/uk-company-directors-adopt-identity-verification/</link>
-      <guid isPermaLink="false">identitybrief-e98675471443cae6</guid>
-      <pubDate>Thu, 19 Nov 2026 15:29:34 +0000</pubDate>
-      <category>fraud</category>
-      <description>UK directors now have to comply with identity verification laws to register or manage business entities. This requirement increases transparency and reduces fraud risk in corporate registrations. The adoption rate is high, but smaller entities might struggle with compliance costs.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>Claim your pass at our Super Early Bird Rate today! Save €1,800!</title>
-      <link>https://identityweek.net/claim-your-pass-at-our-super-early-bird-rate-today-save-e1800/</link>
-      <guid isPermaLink="false">identitybrief-2dfbf85488219f92</guid>
-      <pubDate>Thu, 19 Nov 2026 12:49:01 +0000</pubDate>
-      <category>fraud</category>
-      <description>An identity conference offers substantial discounts on passes for early registration. It’s an opportunity to learn about new identity technologies and network with peers. Availability may be limited based on registration timing and attendee response.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>N-able Blames Service Disruption on Cyberattack</title>
-      <link>https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/</link>
-      <guid isPermaLink="false">identitybrief-8787532169b4ac84</guid>
-      <pubDate>Fri, 20 Nov 2026 09:08:35 +0000</pubDate>
-      <category>auth</category>
-      <description>N-able faced a cyberattack causing service disruption, potentially leading to credential theft. Such incidents highlight the ongoing risk of credential exposure in service outages. Service providers must bolster defenses against attacks exploiting downtime vulnerabilities.
-
-— via SecurityWeek</description>
-    </item>
-    <item>
-      <title>A single pull request could have handed attackers the keys to Microsoft’s software supply chain</title>
-      <link>https://www.csoonline.com/article/4251117/a-single-pull-request-could-have-handed-attackers-the-keys-to-microsofts-software-supply-chain.html</link>
-      <guid isPermaLink="false">identitybrief-13c40184c0a8bec6</guid>
-      <pubDate>Fri, 20 Nov 2026 03:10:04 +0000</pubDate>
-      <category>breach</category>
-      <description>A pull request could have given attackers access to Microsoft's supply chain via unverified scripts. This incident stresses the importance of secure CI/CD credentials, showing how critical pipelines can become targets. Even with a patch, organizations need to scrutinize automated processes closely.
-
-— via CSO Online</description>
-    </item>
-    <item>
-      <title>Flaws in VMware and KVM need attention, if you have time while fixing Java, PHP, and everything else</title>
-      <link>https://www.theregister.com/security/2026/11/20/flaws-in-vmware-and-kvm-need-attention-if-you-have-time-while-fixing-java-php-and-everything-else/5311193</link>
-      <guid isPermaLink="false">identitybrief-63d11e8910318086</guid>
-      <pubDate>Fri, 20 Nov 2026 00:57:45 +0000</pubDate>
-      <category>auth</category>
-      <description>Critical vulnerabilities in VMware and KVM allow potential authentication bypasses. These exploits could lead to unauthorized system access, emphasizing the importance of timely updates. The challenge for teams is juggling priorities with other critical patching, such as Java updates.
-
-— via The Register Security</description>
     </item>
 </channel></rss>
