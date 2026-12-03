@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/identity-live</link>
   <description>Signal for identity &amp; access leaders</description>
     <item>
+      <title>RealSenseID launches with growing biometric access control pipeline, $19M Series B</title>
+      <link>https://www.biometricupdate.com/202612/realsenseid-launches-with-growing-biometric-access-control-pipeline-19m-series-b</link>
+      <guid isPermaLink="false">identitybrief-1b8b115a6be205fa</guid>
+      <pubDate>Wed, 02 Dec 2026 16:39:27 +0000</pubDate>
+      <category>auth</category>
+      <description>RealSenseID steps up its game in biometric access control with new funding. This offers more sophisticated biometric tools for securing access points. But its adoption might be limited to existing partners in the short term.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Microsoft picks Reality Defender, Resemble AI as deepfake detection partners for Teams</title>
+      <link>https://www.biometricupdate.com/202612/microsoft-picks-reality-defender-resemble-ai-as-deepfake-detection-partners-for-teams</link>
+      <guid isPermaLink="false">identitybrief-8d222438bb224aad</guid>
+      <pubDate>Wed, 02 Dec 2026 15:44:25 +0000</pubDate>
+      <category>fraud</category>
+      <description>Microsoft partners with AI firms to detect deepfakes in Teams. Deepfakes threaten identity verification and trust in communications, making detection crucial. However, solutions are only effective as long as AI remains ahead of emerging threats.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Experts call for shared standards to connect Africa’s digital public infrastructure</title>
+      <link>https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure</link>
+      <guid isPermaLink="false">identitybrief-759d511bbddb41a6</guid>
+      <pubDate>Wed, 02 Dec 2026 15:37:44 +0000</pubDate>
+      <category>did</category>
+      <description>Experts push for common digital ID standards in Africa to improve cross-border systems. This could simplify identity verification and data sharing across nations. Still, aligning policies across diverse regions is complex.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Osaic Wealth data breach impacts personal info of 3.3 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</link>
+      <guid isPermaLink="false">identitybrief-676e39b4f0e0018c</guid>
+      <pubDate>Wed, 02 Dec 2026 22:32:39 +0000</pubDate>
+      <category>breach</category>
+      <description>Osaic Wealth's data breach exposes personal data of 3.3 million people. Breaches highlight vulnerabilities in handling sensitive information. Mitigation requires improved detection and response protocols.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
+      <guid isPermaLink="false">identitybrief-da9ad9354ccdafb5</guid>
+      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
+      <category>auth</category>
+      <description>An AI attack on Perplexity aimed to capture cloud credentials. Cloud credentials are a goldmine for attackers seeking to exploit advanced services. Autonomous defenses can lag if not regularly updated or monitored.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>AI agents in penetration tests keep stumbling at the same spot</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/</link>
+      <guid isPermaLink="false">identitybrief-0add071138efee2d</guid>
+      <pubDate>Wed, 02 Dec 2026 10:46:00 +0000</pubDate>
+      <category>research</category>
+      <description>AI tools stumble in penetration tests at asset authorization stages. It's a reminder that AI can simplify penetration testing, but human oversight is still crucial. Manual review ensures AI doesn't miss nuanced security gaps.
+
+— via Help Net Security</description>
+    </item>
+    <item>
+      <title>Finding your ISP router's credentials</title>
+      <link>https://xetera.dev/article/finding-your-isp-routers-credentials</link>
+      <guid isPermaLink="false">identitybrief-6ee9cd2b62bd43d2</guid>
+      <pubDate>Wed, 02 Dec 2026 00:08:29 +0000</pubDate>
+      <category>auth</category>
+      <description>A discussion thread reveals how to uncover default credentials for ISP routers. These credentials are a backdoor hackers might exploit if users don't change them. Remember, leaving them unchanged gives attackers easy access to home networks.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>JAL Achieves Both Stronger Phishing Defense and an Improved Customer Experience with Passkeys</title>
+      <link>https://fidoalliance.org/jal-achieves-both-stronger-phishing-defense-and-an-improved-customer-experience-with-passkeys/</link>
+      <guid isPermaLink="false">identitybrief-ca16e6c49fd319f8</guid>
+      <pubDate>Wed, 02 Dec 2026 15:12:04 +0000</pubDate>
+      <category>breach</category>
+      <description>Japan Airlines switches to using passkeys, boosting anti-phishing defenses and improving user experiences. This marks a shift towards easier and more secure user authentication across businesses. Note: older systems without passkey support may need updates.
+
+— via FIDO Alliance</description>
+    </item>
+    <item>
+      <title>Italy fines security firm €2M for watching the watchmen</title>
+      <link>https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041</link>
+      <guid isPermaLink="false">identitybrief-ed7ecb0506c653cb</guid>
+      <pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+      <category>breach</category>
+      <description>A security firm in Italy faced fines for over-monitoring guard patrols. The incident raises concerns around excessive surveillance undermining privacy laws. Security measures must balance compliance with privacy protections.
+
+— via The Register Security</description>
+    </item>
+    <item>
+      <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
+      <guid isPermaLink="false">identitybrief-50b8c99a536c6caa</guid>
+      <pubDate>Wed, 02 Dec 2026 17:18:56 +0000</pubDate>
+      <category>iam</category>
+      <description>AI agents are pushing the web towards stricter identity proofs. This 'checkpoint web' idea helps protect services from anonymous bad actors. Yet, it presents hurdles for casual or less tech-savvy users.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Lawmakers Probe Data Security at ID Verification Firms</title>
+      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
+      <guid isPermaLink="false">identitybrief-25748569bd8d9f9b</guid>
+      <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
+      <category>fraud</category>
+      <description>New scrutiny towards ID verification firms emerges after a massive data breach. This highlights the need for transparency in data handling practices. But vendor cooperation might slow regulatory progress.
+
+— via Krebs on Security</description>
+    </item>
+    <item>
+      <title>HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access</title>
+      <link>https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html</link>
+      <guid isPermaLink="false">identitybrief-be3ee2adc242329a</guid>
+      <pubDate>Wed, 02 Dec 2026 14:57:04 +0000</pubDate>
+      <category>breach</category>
+      <description>HPE patched major security flaws that threatened full device takeover. Keeping infrastructure updated is critical to preventing exploits that target hard-coded credentials. Legacy systems might need review if similar flaws exist.
+
+— via The Hacker News</description>
+    </item>
+    <item>
+      <title>Language models don't add up identities</title>
+      <link>http://arxiv.org/abs/2612.01930v1</link>
+      <guid isPermaLink="false">identitybrief-c1179ddda8803499</guid>
+      <pubDate>Tue, 01 Dec 2026 14:40:23 +0000</pubDate>
+      <category>research</category>
+      <description>Research shows language models can't yet accurately interpret intersecting identities. Limitations in understanding complex identity features lead to errors in data models. Training and fine-tuning improvements are essential to enhance accuracy.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Public Sector Zero Trust: Continuous Identity Security Guide</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOa05Wejg3cDg2SnBJdkpZZmdUMDBvZk5HQkxxWjZ0RTkwcWViN1pzSS1pSVpyaExDbUtwRjZXdV9vclZOb1lYYUlTRk1HMXBWZ25Pd2p1cWFIS05lTVRoTVRNWUo2YU5TazNTVm9NbkNfYVR0SnBNV2VOTGlKc0tIWVk3eDRiNGFuWXJFc1J4dnVlU1V3?oc=5</link>
+      <guid isPermaLink="false">identitybrief-3c41dd8f24d1d100</guid>
+      <pubDate>Wed, 02 Dec 2026 22:54:37 +0000</pubDate>
+      <category>iam</category>
+      <description>A new guide from Okta on public sector zero trust emphasizes identity security. Integrating continuous identity assessment is key for government operations. Implementing these frameworks requires substantial infrastructure changes.
+
+— via Okta</description>
+    </item>
+    <item>
       <title>US defense of CLOUD Act puts digital ID procurement in focus</title>
       <link>https://www.biometricupdate.com/202612/us-defense-of-cloud-act-puts-digital-id-procurement-in-focus</link>
       <guid isPermaLink="false">identitybrief-951592dffdc96e52</guid>
@@ -1362,145 +1502,5 @@
       <description>The ChainIT paper delves into creating a zero-trust environment for verified Web3 transactions. Establishing comprehensive transaction verifications ensures trust but requires integration at multiple network levels. Only theoretical now, real-world applications are still pending.
 
 — via arXiv</description>
-    </item>
-    <item>
-      <title>Attackers hijack Microsoft’s agent-framework package to steal Azure and CI credentials</title>
-      <link>https://www.csoonline.com/article/4250156/attackers-hijack-microsofts-agent-framework-package-to-steal-azure-and-ci-credentials.html</link>
-      <guid isPermaLink="false">identitybrief-18ed4addecaa40d3</guid>
-      <pubDate>Wed, 18 Nov 2026 11:58:53 +0000</pubDate>
-      <category>breach</category>
-      <description>Microsoft's PyPI package was hijacked, facilitating credential theft. The risk here lies in potentially compromised CI/CD systems via a trusted development environment. Although mitigated quickly, this highlights ongoing supply chain risks in software development.
-
-— via CSO Online</description>
-    </item>
-    <item>
-      <title>Hackers exploit Microsoft 365 outage to launch credential phishing campaign</title>
-      <link>https://www.csoonline.com/article/4249611/hackers-exploit-microsoft-365-outage-to-launch-credential-phishing-campaign-2.html</link>
-      <guid isPermaLink="false">identitybrief-d49e9c8e52b7b9bf</guid>
-      <pubDate>Tue, 17 Nov 2026 11:10:22 +0000</pubDate>
-      <category>breach</category>
-      <description>A Microsoft 365 outage was used as a pretext in a phishing scam. Attackers are exploiting service disruptions to make phishing attempts seem credible. Organizations must be vigilant for such tactics, which are particularly effective during ongoing disruptions.
-
-— via CSO Online</description>
-    </item>
-    <item>
-      <title>On the Reliability of CyberGym Evaluation: Task Material Consistency and Reference-Target Identity</title>
-      <link>http://arxiv.org/abs/2611.25790v1</link>
-      <guid isPermaLink="false">identitybrief-086916e51da5f7a8</guid>
-      <pubDate>Thu, 19 Nov 2026 09:20:55 +0000</pubDate>
-      <category>research</category>
-      <description>A study focusing on task material consistency in CyberGym evaluations notes inconsistencies. Ensuring consistent evaluation practices highlights potential identity-related issues in cybersecurity training. It's a niche problem that might affect accuracy in vulnerability simulation.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Rotating credentials in Azure API Management</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUY4UkFzZVQzR2dKTnV0dTBMakwwX21LSGVZdFNrWnhPZndvWDdKOWM3djhoemRqdFdicGJncy1TVjZoQU05Nkk3VjFfLVlGRHJyX1RYWDlwNEtHQkVrR0VzNWtzcmNhSU8xZFJmZlk2dGpyaUhNd1E1eTJZelJhUi1HS1NMeFA4WTFkMjhEMW9XM3RKTHNVLWR1VmNmaGRESWN5SmF2eEMwODctNEVmYk9obU8teGR6?oc=5</link>
-      <guid isPermaLink="false">identitybrief-2082fb6015312bd7</guid>
-      <pubDate>Sat, 21 Nov 2026 22:15:59 +0000</pubDate>
-      <category>auth</category>
-      <description>Microsoft discusses rotating credentials within Azure API Management. Credential rotation plays a key role in maintaining secure API practices. The process requires regular implementation to remain effective, a step some may overlook.
-
-— via Microsoft Entra</description>
-    </item>
-    <item>
-      <title>Emptech delivers new biometric ID card and digital wallet for Tanzania</title>
-      <link>https://www.biometricupdate.com/202611/emptech-delivers-new-biometric-id-card-and-digital-wallet-for-tanzania</link>
-      <guid isPermaLink="false">identitybrief-ae2129d906bf77f7</guid>
-      <pubDate>Fri, 20 Nov 2026 17:05:55 +0000</pubDate>
-      <category>did</category>
-      <description>Emptech has introduced a biometric ID card and digital wallet for Tanzania. This provides enhanced security and mobile access capabilities for citizens, marking a significant step in national identity management. The catch: the rollout is limited to Tanzania, and other regions must await similar infrastructure.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Mitek, FusionAuth and Identos strengthen leadership and advisory teams</title>
-      <link>https://www.biometricupdate.com/202611/mitek-fusionauth-and-identos-strengthen-leadership-and-advisory-teams</link>
-      <guid isPermaLink="false">identitybrief-efb3935477e598ca</guid>
-      <pubDate>Fri, 20 Nov 2026 19:45:29 +0000</pubDate>
-      <category>did</category>
-      <description>Mitek, FusionAuth, and Identos are boosting their teams with new leadership. This reflects a push to refine identity authorization standards and expand market presence. But these are internal changes; widespread impacts will depend on how strategies are executed.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Poland approves draft EUDI Wallet law, building on mObywatel</title>
-      <link>https://www.biometricupdate.com/202611/poland-approves-draft-eudi-wallet-law-building-on-mobywatel</link>
-      <guid isPermaLink="false">identitybrief-0f2982a9a589c830</guid>
-      <pubDate>Fri, 20 Nov 2026 16:49:10 +0000</pubDate>
-      <category>did</category>
-      <description>Poland has okayed a draft law for the European Digital Identity Wallet. This aligns the country's regulations with eIDAS 2.0 and promises easier cross-border business for Poles. However, adoption remains voluntary, which may slow immediate impact.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>International Fraud Awareness Week: Visa launches Threat Intelligence Platform</title>
-      <link>https://identityweek.net/international-fraud-awareness-week-visa-launches-threat-intelligence-platform/</link>
-      <guid isPermaLink="false">identitybrief-cbc5a1bb25e78e54</guid>
-      <pubDate>Fri, 20 Nov 2026 13:01:51 +0000</pubDate>
-      <category>fraud</category>
-      <description>Visa launches a Threat Intelligence Platform during Fraud Awareness Week, focusing on dark web activity. This aims to help financial institutions prevent account takeovers and credential compromise. Be aware, though, adoption might be restricted to certain institutions or regions initially.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control</title>
-      <link>https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html</link>
-      <guid isPermaLink="false">identitybrief-9dbbebdeb6a3a85d</guid>
-      <pubDate>Fri, 20 Nov 2026 16:58:16 +0000</pubDate>
-      <category>auth</category>
-      <description>Bazuka, a new Android malware, uses fake overlays to covertly steal credentials. This emphasizes the need for constant vigilance on app permissions and security updates. Its scope is currently Android-specific, but it signals broader risks if adapted.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>SBC Medical Group Data Breach Impacts Over 2 Million</title>
-      <link>https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/</link>
-      <guid isPermaLink="false">identitybrief-e2f4d2b5bc6a5608</guid>
-      <pubDate>Fri, 20 Nov 2026 11:36:51 +0000</pubDate>
-      <category>breach</category>
-      <description>SBC Medical Group faced a massive data breach in Japan. It underscores vulnerabilities in protecting customer data globally. Remember, the impacts span regulatory and trust factors, compelling proactive data protection.
-
-— via SecurityWeek</description>
-    </item>
-    <item>
-      <title>F5 scrambles to fix more critical BIG-IP security flaws</title>
-      <link>https://www.csoonline.com/article/4251711/f5-scrambles-to-fix-more-critical-big-ip-security-flaws-2.html</link>
-      <guid isPermaLink="false">identitybrief-5dbc82d0b197982d</guid>
-      <pubDate>Sat, 21 Nov 2026 00:16:44 +0000</pubDate>
-      <category>iam</category>
-      <description>F5 is patching critical flaws in its BIG-IP access management system, risking remote code execution. This underscores the importance of timely application of security patches to maintain access integrity. The catch: all patches need application across affected systems, and delays pose security risks.
-
-— via CSO Online</description>
-    </item>
-    <item>
-      <title>Visa, Mastercard theft included info useful for phishing, but not draining bank accounts, say researchers</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/20/visa-mastercard-theft-included-info-useful-for-phishing-but-not-draining-bank-accounts-say-researchers/5311478</link>
-      <guid isPermaLink="false">identitybrief-c88bd93433168b94</guid>
-      <pubDate>Fri, 20 Nov 2026 21:27:56 +0000</pubDate>
-      <category>breach</category>
-      <description>Recent data theft involving Visa and Mastercard includes information useful for phishing. It shows the threat of non-financial data being used for further cyber attacks. The miss here is there's no direct financial loss, making it a challenge to motivate immediate corrective actions.
-
-— via The Register Security</description>
-    </item>
-    <item>
-      <title>Still tracking company passwords in spreadsheets? You’re flying blind.</title>
-      <link>https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/</link>
-      <guid isPermaLink="false">identitybrief-6985eaf9aae7ac79</guid>
-      <pubDate>Fri, 20 Nov 2026 15:00:10 +0000</pubDate>
-      <category>breach</category>
-      <description>Hosting company passwords in spreadsheets leaves you exposed. Password management tools offer better visibility and security, bridging gaps spreadsheets can't. Note the caveat: transitioning to new systems can disrupt workflows without careful planning.
-
-— via BleepingComputer</description>
-    </item>
-    <item>
-      <title>Critical flaw in VMware vCenter allows authentication bypass</title>
-      <link>https://www.csoonline.com/article/4251012/critical-flaw-in-vmware-vcenter-allows-authentication-bypass-2.html</link>
-      <guid isPermaLink="false">identitybrief-67037153132c5755</guid>
-      <pubDate>Thu, 19 Nov 2026 21:07:25 +0000</pubDate>
-      <category>breach</category>
-      <description>VMware vCenter has a critical flaw allowing authentication bypass. Immediate patching is necessary to prevent unauthorized access. The downside: systems on older versions might lack a straightforward upgrade path.
-
-— via CSO Online</description>
     </item>
 </channel></rss>
