@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/identity-live</link>
   <description>Signal for identity &amp; access leaders</description>
     <item>
+      <title>Norwegian Refugee Council seeks biometric ID verification vendor for Nigeria</title>
+      <link>https://www.biometricupdate.com/202612/norwegian-refugee-council-seeks-biometric-id-verification-vendor-for-nigeria</link>
+      <guid isPermaLink="false">identitybrief-c719f4e456cbd9f3</guid>
+      <pubDate>Thu, 03 Dec 2026 19:50:01 +0000</pubDate>
+      <category>did</category>
+      <description>The Norwegian Refugee Council is looking for a biometric ID verification provider for operations in Nigeria. This will help support refugee identification in challenging conditions where traditional documents may not exist. However, the solution requires a vendor and context-sensitive tech that can handle the unique local challenges.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>US lawmakers press five identity verification firms on data retention</title>
+      <link>https://www.biometricupdate.com/202612/us-lawmakers-press-five-identity-verification-firms-on-data-retention</link>
+      <guid isPermaLink="false">identitybrief-09ba8d9267456b03</guid>
+      <pubDate>Thu, 03 Dec 2026 19:55:00 +0000</pubDate>
+      <category>fraud</category>
+      <description>US lawmakers are scrutinizing five identity firms over data retention policies. This inquiry highlights the importance of transparency in handling personal data amidst rising identity theft fears. The discussions are early-stage, and actual changes in practices are not guaranteed without broader legislative action.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
+      <guid isPermaLink="false">identitybrief-5a31efeaa633ec5e</guid>
+      <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
+      <category>breach</category>
+      <description>DoorDash has reported a data breach via AI-powered cyberattacks, compromising customer data. It's a reminder that even major platforms remain vulnerable to sophisticated attacks. The catch is in the details: data stolen depends on user interaction with the platform.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks</title>
+      <link>https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html</link>
+      <guid isPermaLink="false">identitybrief-e3a15fa83a765550</guid>
+      <pubDate>Thu, 03 Dec 2026 12:34:55 +0000</pubDate>
+      <category>fraud</category>
+      <description>A webinar highlights how attackers still exploit MFA with phishing. Despite MFA's effectiveness, phishing methods are evolving with AI to bypass it. It’s a reminder that MFA isn’t foolproof and needs continuous monitoring and enhancement.
+
+— via The Hacker News</description>
+    </item>
+    <item>
+      <title>Bedroq wins £263K contract for Met Police fixed facial recognition cameras</title>
+      <link>https://www.biometricupdate.com/202612/bedroq-wins-263k-contract-for-met-police-fixed-facial-recognition-cameras</link>
+      <guid isPermaLink="false">identitybrief-fe3398cfa3298461</guid>
+      <pubDate>Thu, 03 Dec 2026 18:53:56 +0000</pubDate>
+      <category>auth</category>
+      <description>Bedroq has won a contract to provide fixed facial recognition cameras for the Metropolitan Police. This contract advances the UK's use of facial recognition technology in law enforcement. However, it raises ongoing concerns about privacy and the technology's accuracy and biases.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
+      <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
+      <guid isPermaLink="false">identitybrief-0ec25c866e784fc1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:14:17 +0000</pubDate>
+      <category>breach</category>
+      <description>Hackers are using device-code phishing to plant rogue devices in Entra ID tenants. This issue demonstrates how phishing can bypass conventional defences like password resets. The challenge is detecting such devices, which often blend into legitimate traffic unless actively monitored.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Biometric Update: FIDO is developing a standard for verifying phone number possession</title>
+      <link>https://fidoalliance.org/biometric-update-fido-is-developing-a-standard-for-verifying-phone-number-possession/</link>
+      <guid isPermaLink="false">identitybrief-ecc19075ea76cc17</guid>
+      <pubDate>Thu, 03 Dec 2026 22:39:11 +0000</pubDate>
+      <category>auth</category>
+      <description>The FIDO Alliance is working on a standard for verifying phone number possession. This aims to strengthen phone-based authentications by using cryptographic methods instead of traditional SMS or voice channels. The key limitation is its early stage; it's just a plan, so no immediate way to implement it yet.
+
+— via FIDO Alliance</description>
+    </item>
+    <item>
+      <title>Microsoft 365 attackers are bypassing password resets by registering their own rogue devices</title>
+      <link>https://www.csoonline.com/article/4256610/microsoft-365-attackers-are-bypassing-password-resets-by-registering-their-own-rogue-devices.html</link>
+      <guid isPermaLink="false">identitybrief-423c2afa82ae6f0f</guid>
+      <pubDate>Fri, 04 Dec 2026 03:04:44 +0000</pubDate>
+      <category>breach</category>
+      <description>Phishers are registering rogue devices in Microsoft 365 environments for sustained access, unaffected by password resets. This persistence means rogue devices must be manually purged to secure accounts effectively. It's a notable vulnerability, but realizing which devices are rogue requires vigilance and immediate action.
+
+— via CSO Online</description>
+    </item>
+    <item>
+      <title>OIDF responds to Australia’s CDR FAPI 2.0 consultation</title>
+      <link>https://openid.net/oidf-responds-to-australias-cdr-fapi-2-0-consultation/</link>
+      <guid isPermaLink="false">identitybrief-746c5c14779bfed1</guid>
+      <pubDate>Thu, 03 Dec 2026 20:55:29 +0000</pubDate>
+      <category>auth</category>
+      <description>The OpenID Foundation has weighed in on aligning Australia's CDR with FAPI 2.0. This move is aimed at bolstering security for Australia's Consumer Data Rights in line with global standards. Still, this is just feedback for a consultation draft, so changes might not happen immediately.
+
+— via OpenID Foundation</description>
+    </item>
+    <item>
+      <title>OpenID for Identity Assurance published as an ISO/IEC standard</title>
+      <link>https://openid.net/openid-for-identity-assurance-published-as-an-iso-iec-standard/</link>
+      <guid isPermaLink="false">identitybrief-9578f6cf305f1b25</guid>
+      <pubDate>Thu, 03 Dec 2026 10:12:20 +0000</pubDate>
+      <category>fraud</category>
+      <description>OpenID for Identity Assurance is now an ISO/IEC standard. This marks a significant step in providing globally recognized privacy-preserving identity verification. The limitation is that as a standard, it still requires adoption and implementation, which can be slow and varied across different regions.
+
+— via OpenID Foundation</description>
+    </item>
+    <item>
+      <title>NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE</title>
+      <link>http://arxiv.org/abs/2612.05449v1</link>
+      <guid isPermaLink="false">identitybrief-3d65488d920fcff2</guid>
+      <pubDate>Thu, 03 Dec 2026 10:46:19 +0000</pubDate>
+      <category>research</category>
+      <description>NASReplayLab investigates downlink NAS replay protection in 4G systems. It examines how srsRAN handles repeated network messages, crucial for cellular security. However, the study is narrow, specifically focused on open-source software and not immediately applicable to all 4G systems.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees</title>
+      <link>http://arxiv.org/abs/2612.05445v1</link>
+      <guid isPermaLink="false">identitybrief-29eec9f88439032e</guid>
+      <pubDate>Thu, 03 Dec 2026 10:44:25 +0000</pubDate>
+      <category>research</category>
+      <description>The CrossDID proposal aims to bridge decentralized identity systems across blockchains. It promises privacy-preserving, cross-chain identity management with proactive security measures. However, the concept is theoretical, and real-world application might face integration hurdles.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Biometric Authentication Mechanisms</title>
+      <link>http://arxiv.org/abs/2612.05365v1</link>
+      <guid isPermaLink="false">identitybrief-e227a8f8383c5466</guid>
+      <pubDate>Thu, 03 Dec 2026 09:49:53 +0000</pubDate>
+      <category>research</category>
+      <description>A study proposes better use of biometric credentials for authentication. It suggests new methods to optimize biometric verification beyond simple threshold adjustments. But, this research is mostly theoretical, with improvements needing real-world validation.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Signing in without actually signing in</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNazlRZlkyUXpaM1NIV2s4d1Ewdl9vQ3E3RHo1Y1dJQXB0LUstd2xhZjZJSnF4dkFVM1JTb09PN09FQnBJSk1SWEVjQWh3ODlVeWoxUEptbHJoVWw0dGlhcnA2NTNPOFZLdF9EcExIS3ZrVW9VM2dkNEVlTnVGOUk4QUFZXzZFdkdyRjF0dE9B?oc=5</link>
+      <guid isPermaLink="false">identitybrief-e907cfa3db371c14</guid>
+      <pubDate>Thu, 03 Dec 2026 21:21:01 +0000</pubDate>
+      <category>iam</category>
+      <description>Okta discusses methods for seamless, invisible sign-ins without active user engagement. Enhancing user experience by removing friction points might yield safer interactions. Real-world application can be complex, with varied readiness across client systems needing updates.
+
+— via Okta</description>
+    </item>
+    <item>
       <title>RealSenseID launches with growing biometric access control pipeline, $19M Series B</title>
       <link>https://www.biometricupdate.com/202612/realsenseid-launches-with-growing-biometric-access-control-pipeline-19m-series-b</link>
       <guid isPermaLink="false">identitybrief-1b8b115a6be205fa</guid>
@@ -1362,145 +1502,5 @@
       <description>A third-party breach has exposed Chase, Visa, and Mastercard customer data. This breach underscores vulnerabilities in supply chain security affecting multiple financial institutions. Until full scope and reach are assessed, the focus is chiefly on third-party payment processors.
 
 — via BleepingComputer</description>
-    </item>
-    <item>
-      <title>Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication</title>
-      <link>https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html</link>
-      <guid isPermaLink="false">identitybrief-7008c485fa38b4e8</guid>
-      <pubDate>Thu, 19 Nov 2026 15:11:06 +0000</pubDate>
-      <category>auth</category>
-      <description>A zero-day in VMware vCenter allows network attackers to bypass authentication. Immediate patching is crucial to prevent unauthorized access to virtual machines. However, reliance on timely updates complicates protection for organizations with complex infrastructure.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>Why Holiday Security Can't Wait for Black Friday</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday</link>
-      <guid isPermaLink="false">identitybrief-a839b0228bae1f73</guid>
-      <pubDate>Thu, 19 Nov 2026 14:00:00 +0000</pubDate>
-      <category>fraud</category>
-      <description>Bot-driven fraud and holiday social engineering attacks stretch across many weeks, straining security teams and small businesses alike.
-
-— via Dark Reading</description>
-    </item>
-    <item>
-      <title>Everything Is a Web Application, Including Your Firewall</title>
-      <link>https://thehackernews.com/2026/11/everything-is-web-application-including.html</link>
-      <guid isPermaLink="false">identitybrief-193208e89084b673</guid>
-      <pubDate>Thu, 19 Nov 2026 11:52:23 +0000</pubDate>
-      <category>breach</category>
-      <description>PHP2Shell exploits are targeting firewall web applications, notably affecting Palo Alto Networks devices. The ease of remote code execution on exposed devices creates significant access risks. Only affects systems running vulnerable configurations, but showcases the dangers of exposed management interfaces.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>What Is Selective Disclosure and Why Does It Matter?</title>
-      <link>https://blog.spruceid.com/what-is-selective-disclosure-and-why-does-it-matter/</link>
-      <guid isPermaLink="false">identitybrief-a2b66834477f9098</guid>
-      <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
-      <category>did</category>
-      <description>Selective disclosure lets users share only necessary credential attributes. It's vital for minimizing data exposure in digital identity solutions. Widespread adoption hinges on infrastructure supporting limited information sharing securely.
-
-— via Spruce ID</description>
-    </item>
-    <item>
-      <title>Building resilience into digital identity takes on new urgency</title>
-      <link>https://www.biometricupdate.com/202611/building-resilience-into-digital-identity-takes-on-new-urgency</link>
-      <guid isPermaLink="false">identitybrief-bf45ddb70048009e</guid>
-      <pubDate>Sat, 21 Nov 2026 16:28:13 +0000</pubDate>
-      <category>did</category>
-      <description>There's a growing effort to boost resilience in biometric and digital identity systems. The key point here is that as these systems become more valuable, the pressure from cyber threats increases, making this resilience crucial. The catch is that these efforts require alignment across various platforms and jurisdictions, which isn't easy.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Sri Lanka’s digital ID ambitions face a bigger test: Making government data work</title>
-      <link>https://www.biometricupdate.com/202611/sri-lankas-digital-id-ambitions-face-a-bigger-test-making-government-data-work</link>
-      <guid isPermaLink="false">identitybrief-26bb55b435f73339</guid>
-      <pubDate>Sat, 21 Nov 2026 15:41:42 +0000</pubDate>
-      <category>did</category>
-      <description>Sri Lanka is pushing forward with its Unique Digital Identity initiative, but the real test will be making government data interoperable and reliable. This matters because without reliable data sharing, digital IDs won't reach their potential in improving public services. The challenge is in adapting existing government infrastructures to work together, which has proven difficult elsewhere.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Microsoft Entra Connect Health flaw exploited to steal tenant data</title>
-      <link>https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/</link>
-      <guid isPermaLink="false">identitybrief-7e3153a77bb316a9</guid>
-      <pubDate>Sat, 21 Nov 2026 18:01:58 +0000</pubDate>
-      <category>breach</category>
-      <description>A flaw in Microsoft's Entra Connect Health was exploited, leading to a data breach. This highlights the dangers of vulnerabilities in widely used identity management services. The limitation here is that the breach details are sketchy, with Microsoft not providing full insights into the exploit's scope.
-
-— via BleepingComputer</description>
-    </item>
-    <item>
-      <title>Rackspace Spot breach let hackers access customer Kubernetes secrets</title>
-      <link>https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/</link>
-      <guid isPermaLink="false">identitybrief-069e9d2518d3611f</guid>
-      <pubDate>Sat, 21 Nov 2026 22:59:58 +0000</pubDate>
-      <category>breach</category>
-      <description>Rackspace's Spot platform was breached, giving hackers access to Kubernetes secrets. This shows the risks cloud platforms face from credential-based attacks. The issue is implementation-specific, and users must rely on cloud providers' security measures.
-
-— via BleepingComputer</description>
-    </item>
-    <item>
-      <title>A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats</title>
-      <link>https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html</link>
-      <guid isPermaLink="false">identitybrief-0ad755f2681c3730</guid>
-      <pubDate>Sat, 21 Nov 2026 11:53:07 +0000</pubDate>
-      <category>auth</category>
-      <description>Researchers used a malicious webpage to compromise Meta Muse, accessing users’ private chats. This is important as it demonstrates potential vulnerabilities in conversational AI systems. However, the attack was simulated in a controlled environment, not affecting real users.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>Helix makes the case for voice age estimation backed by independent testing</title>
-      <link>https://www.biometricupdate.com/202611/helix-makes-the-case-for-voice-age-estimation-backed-by-independent-testing</link>
-      <guid isPermaLink="false">identitybrief-79229d9f33beb9c8</guid>
-      <pubDate>Fri, 20 Nov 2026 18:38:19 +0000</pubDate>
-      <category>did</category>
-      <description>Helix unveiled voice-based biometric age estimation backed by independent tests. This tech could aid in identity and age verification without much delay. The technology is new and currently limited to initial tests, leaving many details yet to be proven in the field.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>VMware patches vCenter zero-day exploited in attacks since September</title>
-      <link>https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/</link>
-      <guid isPermaLink="false">identitybrief-b747ce58ac6e7d96</guid>
-      <pubDate>Fri, 20 Nov 2026 00:26:25 +0000</pubDate>
-      <category>breach</category>
-      <description>VMware patched a vCenter zero-day vulnerability already exploited in attacks. This vulnerability enables attackers to bypass authentication, posing a significant threat to enterprise security. The fix is out, but timely updates are critical for users still vulnerable.
-
-— via BleepingComputer</description>
-    </item>
-    <item>
-      <title>The professionalisation of fraud: Key points</title>
-      <link>https://identityweek.net/the-professionalisation-of-fraud-key-points/</link>
-      <guid isPermaLink="false">identitybrief-ac76b4c56f69aaf9</guid>
-      <pubDate>Thu, 19 Nov 2026 12:32:25 +0000</pubDate>
-      <category>fraud</category>
-      <description>Fraud is declining globally but is getting more sophisticated. This complexity means authentication and fraud teams must constantly adapt to AI-assisted fraud techniques. The downside is that sophisticated fraud is harder to detect, requiring more advanced monitoring systems.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>European Commission Confirms AI-Assisted Cyberattack Disrupted Services</title>
-      <link>https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/</link>
-      <guid isPermaLink="false">identitybrief-147510ad1dda0a8a</guid>
-      <pubDate>Fri, 20 Nov 2026 10:51:42 +0000</pubDate>
-      <category>breach</category>
-      <description>An AI-assisted cyberattack disrupted European Commission services. This incident shows how AI can be weaponized to target major institutions. As no data breach was confirmed, it highlights the importance of having effective response measures even without apparent data compromise.
-
-— via SecurityWeek</description>
-    </item>
-    <item>
-      <title>ChainIT Transaction Truth: Stablecoins, Web3 Wallets, and Multi-Rail Commerce. A Zero-Trust Control Plane for Verified Identity, Organizational Authority, Runtime Compliance, Secure Wallet Execution, and Immutable Settlement Evidence</title>
-      <link>http://arxiv.org/abs/2611.24659v1</link>
-      <guid isPermaLink="false">identitybrief-ce585fea5654ccd1</guid>
-      <pubDate>Wed, 18 Nov 2026 15:58:37 +0000</pubDate>
-      <category>research</category>
-      <description>The ChainIT paper delves into creating a zero-trust environment for verified Web3 transactions. Establishing comprehensive transaction verifications ensures trust but requires integration at multiple network levels. Only theoretical now, real-world applications are still pending.
-
-— via arXiv</description>
     </item>
 </channel></rss>
