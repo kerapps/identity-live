@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/identity-live</link>
   <description>Signal for identity &amp; access leaders</description>
     <item>
+      <title>Identity checks reach further</title>
+      <link>https://www.biometricupdate.com/202612/identity-checks-reach-further</link>
+      <guid isPermaLink="false">identitybrief-ed8da2e652ec0c68</guid>
+      <pubDate>Sat, 05 Dec 2026 17:22:50 +0000</pubDate>
+      <category>did</category>
+      <description>Identity verification is branching out in complexity and reach. This shift complicates how organizations discern and control who’s doing what. Consent remains a tricky issue, especially with AI and government data.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Oshen Labs targets Somalia’s academic credential verification gap</title>
+      <link>https://www.biometricupdate.com/202612/oshen-labs-targets-somalias-academic-credential-verification-gap</link>
+      <guid isPermaLink="false">identitybrief-8bf75055fccd86f7</guid>
+      <pubDate>Fri, 04 Dec 2026 15:59:24 +0000</pubDate>
+      <category>did</category>
+      <description>Oshen Labs addresses Somalia's flawed academic credential verification. Their platform lets institutions issue verifiable digital credentials abroad. It’s promising, but its rollout is limited to participating schools.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>AI Agent Identity Launches Next Phase of Identity Security</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TdzZCSm9YYlFXR2lTa1JmOHlFMDB0WEVyYlpOTm0wQVdqNlNkQkZVLW9oS0N1bGhXY25iZXZXNkJxd3NDVE9COTVkRFZydGZkUGZmVWhzX2NrX21KaDltSDRNTQ?oc=5</link>
+      <guid isPermaLink="false">identitybrief-cdd1bf4d3a217be2</guid>
+      <pubDate>Wed, 02 Dec 2026 12:34:37 +0000</pubDate>
+      <category>iam</category>
+      <description>AI Agent Identity heralds a new era in identity security. It's about leveraging AI for more adaptive and dynamic identity solutions. Implementation details are scant, pegging this as a work-in-progress for most teams.
+
+— via Gartner</description>
+    </item>
+    <item>
+      <title>SoK: Who Guarantees Uniqueness? Provenance and Trust Placement in Biometric Deduplication</title>
+      <link>http://arxiv.org/abs/2612.05276v1</link>
+      <guid isPermaLink="false">identitybrief-16c695cdb759f1eb</guid>
+      <pubDate>Thu, 03 Dec 2026 08:59:04 +0000</pubDate>
+      <category>research</category>
+      <description>A new paper examines deduplication in biometric systems. It highlights the complexity of ensuring unique identities and compliance checks. Many obligations identified need public verification, a gap in many current deployments.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>FIDO Alliance Launches Effort to End Industry Reliance on Phishable SMS OTPs</title>
+      <link>https://fidoalliance.org/fido-alliance-launches-effort-to-end-industry-reliance-on-phishable-sms-otps/</link>
+      <guid isPermaLink="false">identitybrief-dca7dc6fe047e84d</guid>
+      <pubDate>Thu, 03 Dec 2026 13:45:19 +0000</pubDate>
+      <category>auth</category>
+      <description>The FIDO Alliance is pushing to eliminate reliance on SMS OTPs. Their new protocol aims for secure phone-based authentication without divulging phone numbers. Adoption depends on universal carrier support, which isn’t guaranteed.
+
+— via FIDO Alliance</description>
+    </item>
+    <item>
+      <title>Vida passes BixeLab’s Level 3 biometric spoof detection test</title>
+      <link>https://www.biometricupdate.com/202612/vida-passes-bixelabs-level-3-biometric-spoof-detection-test</link>
+      <guid isPermaLink="false">identitybrief-29a74307197ef58e</guid>
+      <pubDate>Fri, 04 Dec 2026 19:48:59 +0000</pubDate>
+      <category>fraud</category>
+      <description>Vida’s Verify software passes advanced biometric spoof tests. Achieving a zero percent error rate helps bolster fraud defense. Despite high accuracy, its high attack non-response rate hints at usability challenges.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls</title>
+      <link>https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html</link>
+      <guid isPermaLink="false">identitybrief-dac2c0cb9897f1d3</guid>
+      <pubDate>Fri, 04 Dec 2026 12:01:33 +0000</pubDate>
+      <category>breach</category>
+      <description>A 21-year-old Netfilter bug makes Linux firewalls blind to some IPv6 traffic. This flaw enables attackers to bypass protections unnoticed. Mitigation requires prompt patching, but aging systems might lag behind.
+
+— via CSO Online</description>
+    </item>
+    <item>
+      <title>Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)</title>
+      <link>https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/</link>
+      <guid isPermaLink="false">identitybrief-113ed1456d87b4b1</guid>
+      <pubDate>Fri, 04 Dec 2026 10:56:23 +0000</pubDate>
+      <category>breach</category>
+      <description>Acronis faces a high-severity vulnerability in its backup tools. It's an authorization flaw allowing data access without user input. The exposure highlights the risk in popular administrative tools when overlooked.
+
+— via Help Net Security</description>
+    </item>
+    <item>
+      <title>Woolworths discloses data breach affecting up to 14 million Australians</title>
+      <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
+      <guid isPermaLink="false">identitybrief-fd98b7b66db78db8</guid>
+      <pubDate>Fri, 04 Dec 2026 08:38:40 +0000</pubDate>
+      <category>breach</category>
+      <description>Woolworths reveals a data breach impacting 14 million. Exposed customer data raises concerns about personal information security. The scope forces companies to reassess their data protection strategies and breach responses.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Unified Remote Lifecycle Management of Kernel-Level Network Programs</title>
+      <link>http://arxiv.org/abs/2612.05843v1</link>
+      <guid isPermaLink="false">identitybrief-79ee550e4f34e82a</guid>
+      <pubDate>Thu, 03 Dec 2026 14:49:58 +0000</pubDate>
+      <category>research</category>
+      <description>eBPF programs get a lifecycle management boost through a new Open Command and Control profile. Streamlining this process can enhance security and observability in cloud systems. Full functionality relies on compatible toolsets.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems</title>
+      <link>http://arxiv.org/abs/2612.05686v1</link>
+      <guid isPermaLink="false">identitybrief-dcce60a91a6d57df</guid>
+      <pubDate>Thu, 03 Dec 2026 13:37:15 +0000</pubDate>
+      <category>research</category>
+      <description>MICE framework reveals authorization discrepancies in IoT setups. By mapping device effects against policies, it helps secure IoT interactions. Scaling the framework to diverse IoT ecosystems remains a hurdle.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</link>
+      <guid isPermaLink="false">identitybrief-8ec3d30069e3d515</guid>
+      <pubDate>Thu, 03 Dec 2026 17:45:35 +0000</pubDate>
+      <category>breach</category>
+      <description>A roundup of security incidents highlights the varied tactics of cyber threats today. Both AI-driven and traditional methods show their disruption potential. Firms must tailor defenses to these evolving and unexpected methods.
+
+— via The Hacker News</description>
+    </item>
+    <item>
+      <title>What’s new in Microsoft Security: December 2026</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/</link>
+      <guid isPermaLink="false">identitybrief-f3983b337d34ebb9</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+      <category>iam</category>
+      <description>Microsoft outlines new security updates impacting identity and endpoint teams. Understanding these changes is crucial for maintaining robust defenses. As always, staying updated depends on compatibility and organizational policies.
+
+— via Microsoft Security</description>
+    </item>
+    <item>
+      <title>Secure AI Agents in Okta From Any Cross App Access-Supported IdP</title>
+      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTFBoMHVfUUozNG9MVlluMHZGYWtoVUhsWmg4UnAweVJoUkNvQU5tdlpSOTRDS0o1ejRYdEFLb1FLVlJZTmF1OUpzS1FTT0VfVlRrdVVNU3hydDBmd1RYakZid0hxTEZVdl84RGZSY25OakF5N0liZ3I3WGxYcw?oc=5</link>
+      <guid isPermaLink="false">identitybrief-10a9aefda051f434</guid>
+      <pubDate>Fri, 04 Dec 2026 20:41:44 +0000</pubDate>
+      <category>iam</category>
+      <description>Okta introduces security measures for AI agents across apps. This step strengthens cross-app security in a world leaning on AI tools. Its efficacy hinges on integration with varied identity providers.
+
+— via Okta</description>
+    </item>
+    <item>
       <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
       <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
       <guid isPermaLink="false">identitybrief-a1ce6eda0fee6ace</guid>
@@ -1362,145 +1502,5 @@
       <description>VMware patches critical authentication vulnerabilities in vCenter and ESX. These vulnerabilities could allow unauthorized access or code execution on critical systems. Admins must ensure timely patch deployment to prevent exposure.
 
 — via SecurityWeek</description>
-    </item>
-    <item>
-      <title>Gatwick drop-off customers' personal data exposed in supplier breach</title>
-      <link>https://www.theregister.com/security/2026/11/25/gatwick-drop-off-customers-personal-data-exposed-in-supplier-breach/5312060</link>
-      <guid isPermaLink="false">identitybrief-bd5728b34d4f0866</guid>
-      <pubDate>Wed, 25 Nov 2026 11:16:18 +0000</pubDate>
-      <category>breach</category>
-      <description>Gatwick’s drop-off customers’ data has been exposed due to a supplier breach. This exposure shows how vulnerable supply chain dependencies can be for personal data protection. The catch: Gatwick isn't alone — many businesses depend on third-party security practices.
-
-— via The Register Security</description>
-    </item>
-    <item>
-      <title>PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers</title>
-      <link>http://arxiv.org/abs/2611.33015v1</link>
-      <guid isPermaLink="false">identitybrief-4377414cd268830a</guid>
-      <pubDate>Tue, 24 Nov 2026 17:33:24 +0000</pubDate>
-      <category>research</category>
-      <description>A new paper highlights vulnerabilities in identity brokers like Keycloak and Vault. These vulnerabilities pose a systemic risk to the authentication process across services relying on these brokers. The downside: assessing and addressing these vulnerabilities requires specialized expertise.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>The Customer Who Isn't There: Frankfurt and the Future of CIAM</title>
-      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1yOTVSbU45d3AxOEM0R19zNkJOdEg4dllTbXBRSE82RU92VElKXzVwZTd0c0xhb0RySnRUczdiU2VyUzhPZHFBU25tVU9VbjZ2OUppSHJ3STYyLXpySGZhaDNWME5HMVRMeWhxdkxBOWlsZWlxdGJNbjF3?oc=5</link>
-      <guid isPermaLink="false">identitybrief-e24077dbdf982f8b</guid>
-      <pubDate>Tue, 24 Nov 2026 12:30:00 +0000</pubDate>
-      <category>iam</category>
-      <description>KuppingerCole examines CIAM's future, speculating on innovations in identity management. It hints at evolving approaches needed to serve customers digitally without friction. But it's more concept-driven — practical applications are yet to unfold.
-
-— via KuppingerCole</description>
-    </item>
-    <item>
-      <title>Rotating credentials in Azure API Management</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUpYZEsyVUZucmRMZ3kxRjkxa3F3bU9ldW1iNHZiS2h2Z2ZkclNBSnY5VGhsLXl1MWpwdFZBR1pPMjN3X1hZLWNvYVFRSGMxVmZLazlkUUY3LTNMYi1sQmtCeWdrNHlreldNV2hyT2NpQmZLdVpIa1NYcnAxcndzLUl1SDhlUmFEUk9xN29zZjZEZGdXdGI2TWdQUFNBVHRjdHBoWm5BX2RvT1NGaGx0c2c2YkxNM3Ji?oc=5</link>
-      <guid isPermaLink="false">identitybrief-a93d9b7b3dd430b7</guid>
-      <pubDate>Wed, 25 Nov 2026 10:02:42 +0000</pubDate>
-      <category>auth</category>
-      <description>Microsoft advises on rotating credentials in Azure API Management. Keeping credentials updated helps mitigate risks from leaked access keys. Implementation can be complex — ensuring no disruption in service is key during this rotation process.
-
-— via Microsoft Entra</description>
-    </item>
-    <item>
-      <title>ShinyHunters-linked crew resurfaces on new leak site</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/shinyhunters-inception-leak-site-okta/</link>
-      <guid isPermaLink="false">identitybrief-32d784244c7b2f8c</guid>
-      <pubDate>Tue, 24 Nov 2026 12:47:07 +0000</pubDate>
-      <category>auth</category>
-      <description>ShinyHunters' group reemerges under 'Inception' on a new leak site, Okta reports. They're focused on stealing credentials from various sectors. This ups the stakes for credential management across industries. But remember, new leak sites often disappear as fast as they appear.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>Azure API Management vulnerability exploited to steal customers’ secrets</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/</link>
-      <guid isPermaLink="false">identitybrief-a357e7a402aa37ac</guid>
-      <pubDate>Tue, 24 Nov 2026 12:04:37 +0000</pubDate>
-      <category>breach</category>
-      <description>Attackers have exploited a flaw in Azure API Management to steal customer credentials. This breach illustrates the critical importance of securing API gateways. The catch is only APIM Classic users are affected, so before you panic, check your tier.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/</link>
-      <guid isPermaLink="false">identitybrief-83cd4681e0f03d69</guid>
-      <pubDate>Tue, 24 Nov 2026 09:33:33 +0000</pubDate>
-      <category>breach</category>
-      <description>Hackers breached GlobeTopper's system to steal API credentials, using them to redeem $70,000 in gift cards. This serves as a cautionary tale to secure API access mechanisms rigorously. The gotcha is GlobeTopper only shut down the affected platform after the breach.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO</title>
-      <link>https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/</link>
-      <guid isPermaLink="false">identitybrief-421f4ebe988beaad</guid>
-      <pubDate>Tue, 24 Nov 2026 11:50:21 +0000</pubDate>
-      <category>breach</category>
-      <description>A data breach at South Korean electric company KEPCO exposed 1.5 million people's info. Effective identity verification and access controls are essential to prevent such breaches. This breach serves as a reminder that even critical infrastructure needs bolstered security measures.
-
-— via SecurityWeek</description>
-    </item>
-    <item>
-      <title>How workforce impersonation exploits gaps in employee identity verification</title>
-      <link>https://www.biometricupdate.com/202611/how-workforce-impersonation-exploits-gaps-in-employee-identity-verification</link>
-      <guid isPermaLink="false">identitybrief-c34010fb090135c9</guid>
-      <pubDate>Mon, 23 Nov 2026 19:07:51 +0000</pubDate>
-      <category>fraud</category>
-      <description>Workforce impersonation exploits identity verification gaps. This tactic highlights persistent flaws in ID verification processes. Companies need ongoing, dynamic verification rather than one-time checks. The difficulty is cultural: changing verification processes demands buy-in.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Sint Maarten nears launch of first six digital government services</title>
-      <link>https://www.biometricupdate.com/202611/sint-maarten-nears-launch-of-first-six-digital-government-services</link>
-      <guid isPermaLink="false">identitybrief-b9bfea53ea98ccb8</guid>
-      <pubDate>Mon, 23 Nov 2026 19:39:00 +0000</pubDate>
-      <category>did</category>
-      <description>Sint Maarten is set to launch its first digital government services with a new identity platform. This could streamline citizen services access securely. Keep in mind it’s early days — actual adoption can be sluggish.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>US seeks replacement for 430M-face passport and visa biometric matching system</title>
-      <link>https://www.biometricupdate.com/202611/us-seeks-replacement-for-430m-face-passport-and-visa-biometric-matching-system</link>
-      <guid isPermaLink="false">identitybrief-0d9fb4ab9e01f7ad</guid>
-      <pubDate>Mon, 23 Nov 2026 21:00:46 +0000</pubDate>
-      <category>auth</category>
-      <description>The U.S. seeks a new facial recognition supplier for visa screenings. This could lead to more efficient and accurate identity verification processes. Yet, the dependency on existing systems makes transition complex.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Announcing the Agent Auth (AAuth) Working Group</title>
-      <link>https://openid.net/announcing-the-agent-auth-aauth-working-group/</link>
-      <guid isPermaLink="false">identitybrief-d446acb84724d1ed</guid>
-      <pubDate>Tue, 24 Nov 2026 09:54:43 +0000</pubDate>
-      <category>auth</category>
-      <description>The OpenID Foundation has started the Agent Auth (AAuth) Working Group. AI agents need to act securely across different organizations. This group aims to define how they authenticate. The challenge is it’s just beginning; practical standards are a way off.
-
-— via OpenID Foundation</description>
-    </item>
-    <item>
-      <title>European Commission confirms personal data stolen in AI-assisted cyberattack</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</link>
-      <guid isPermaLink="false">identitybrief-fbc9f17566894033</guid>
-      <pubDate>Tue, 24 Nov 2026 11:32:41 +0000</pubDate>
-      <category>breach</category>
-      <description>The European Commission confirms data theft in an AI-driven cyberattack. It's a jarring call for enhanced AI security measures in data protection. The downside is the breach notice was only via website banner, leaving many unaware.
-
-— via The Register Security</description>
-    </item>
-    <item>
-      <title>Digital wallets: what Japan, Rabobank and PayPal have learned</title>
-      <link>https://identityweek.net/digital-wallets-what-japan-rabobank-and-paypal-have-learned/</link>
-      <guid isPermaLink="false">identitybrief-a0faacac9d3c545c</guid>
-      <pubDate>Mon, 23 Nov 2026 12:53:37 +0000</pubDate>
-      <category>did</category>
-      <description>Digital ID wallets are becoming more mainstream, with national IDs appearing on phones. This makes digital identity more accessible and potentially more secure. However, interoperability and privacy are still significant concerns that need addressing.
-
-— via Identity Week</description>
     </item>
 </channel></rss>
