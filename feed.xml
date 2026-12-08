@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/identity-live</link>
   <description>Signal for identity &amp; access leaders</description>
     <item>
+      <title>EU citizens to present social security documents digitally in EU Wallet</title>
+      <link>https://identityweek.net/eu-citizens-to-present-social-security-documents-digitally-in-eu-wallet/</link>
+      <guid isPermaLink="false">identitybrief-34a98637ddeef62c</guid>
+      <pubDate>Tue, 08 Dec 2026 12:04:08 +0000</pubDate>
+      <category>did</category>
+      <description>The EU will allow digital presentation of social security documents through a new identity wallet. This simplifies how EU citizens prove their right to live or work across Europe. However, the rollout of this digital ID system means more reliance on maintaining secure access and verification methods.
+
+— via Identity Week</description>
+    </item>
+    <item>
+      <title>Australia Post discloses data breach affecting 5 million customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
+      <guid isPermaLink="false">identitybrief-6a829ce31bfc18b4</guid>
+      <pubDate>Tue, 08 Dec 2026 09:57:06 +0000</pubDate>
+      <category>breach</category>
+      <description>Australia Post disclosed a breach affecting 5 million customers' data. This large-scale exposure could lead to increased phishing attacks by exploiting leaked personal information. Notably, comprehensive response measures or consumer remedies have yet to be detailed, which might delay mitigation.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>New South Wales to let parents add children’s digital birth certificates to app</title>
+      <link>https://www.biometricupdate.com/202612/new-south-wales-to-let-parents-add-childrens-digital-birth-certificates-to-app</link>
+      <guid isPermaLink="false">identitybrief-cb4ec2874f2c17f7</guid>
+      <pubDate>Mon, 07 Dec 2026 20:25:43 +0000</pubDate>
+      <category>did</category>
+      <description>New South Wales will add children's digital birth certificates to its app. This move expands digital identity verification options for families. However, it depends heavily on user trust in app security measures and privacy controls.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>DRC taps Margins for biometric ID cards and expands Tridentity’s digital ID role</title>
+      <link>https://www.biometricupdate.com/202612/drc-taps-margins-for-biometric-id-cards-and-expands-tridentitys-digital-id-role</link>
+      <guid isPermaLink="false">identitybrief-15ebfe2999a8e626</guid>
+      <pubDate>Mon, 07 Dec 2026 20:45:33 +0000</pubDate>
+      <category>did</category>
+      <description>The Democratic Republic of the Congo is rolling out biometric ID cards with internal and international cooperation. This effort strengthens identity verification infrastructure domestically. Challenges persist with ensuring data security and broadening access in remote areas.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Push for EU-wide age verification policy continues, but so do objections</title>
+      <link>https://www.biometricupdate.com/202612/push-for-eu-wide-age-verification-policy-continues-but-so-do-objections</link>
+      <guid isPermaLink="false">identitybrief-1366309d97f4a2c7</guid>
+      <pubDate>Mon, 07 Dec 2026 21:38:42 +0000</pubDate>
+      <category>did</category>
+      <description>The EU is still navigating age verification policies, with new initiatives putting emphasis on unified action. This convergence could ease identity verification processes across member states. However, balancing privacy concerns with policy requirements remains a significant hurdle.
+
+— via Biometric Update</description>
+    </item>
+    <item>
+      <title>Ask HN: Were you notified by DoorDash about its 274M-account data breach?</title>
+      <link>https://news.ycombinator.com/item?id=50795410</link>
+      <guid isPermaLink="false">identitybrief-ef427419b98ccec3</guid>
+      <pubDate>Mon, 07 Dec 2026 14:06:55 +0000</pubDate>
+      <category>breach</category>
+      <description>DoorDash experienced a massive data breach affecting 274 million accounts. It matters because personal information like names and email addresses are now potentially in malicious hands. The issue is that many users may not have been directly notified yet, leaving them in the dark about their exposure.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Fintech News: FIDO Alliance Launches Global Initiative to Replace Phishable SMS One-Time Passwords</title>
+      <link>https://fidoalliance.org/fintech-news-fido-alliance-launches-global-initiative-to-replace-phishable-sms-one-time-passwords/</link>
+      <guid isPermaLink="false">identitybrief-d8b81dfec6afb3f4</guid>
+      <pubDate>Mon, 07 Dec 2026 15:20:08 +0000</pubDate>
+      <category>breach</category>
+      <description>FIDO Alliance has launched an initiative to replace SMS one-time passwords with a more secure method. The shift aims to reduce phishing risks by implementing a carrier-backed, phishing-resistant standard. Initially, the reach may be limited to newer devices and requires buy-in from mobile carriers.
+
+— via FIDO Alliance</description>
+    </item>
+    <item>
+      <title>HashiCorp Restricts Software Releases Following Cyberattack</title>
+      <link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
+      <guid isPermaLink="false">identitybrief-6481f055e7fc0f1c</guid>
+      <pubDate>Tue, 08 Dec 2026 13:29:32 +0000</pubDate>
+      <category>auth</category>
+      <description>HashiCorp stopped new software releases after a cyberattack exploited bot accounts to steal credentials. This is critical for users of their tools like Terraform and Vault due to potential risk from malicious updates. The pause affects those who rely on automated updates, creating a delay for pressing changes.
+
+— via SecurityWeek</description>
+    </item>
+    <item>
+      <title>Why the HashiCorp breach is more dangerous than a source-code compromise</title>
+      <link>https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html</link>
+      <guid isPermaLink="false">identitybrief-adadc043bb839470</guid>
+      <pubDate>Tue, 08 Dec 2026 11:15:26 +0000</pubDate>
+      <category>breach</category>
+      <description>HashiCorp's breach might be more dangerous than a simple source-code theft. Attackers stole credentials using compromised automated accounts to ship potentially harmful code. The catch here is that open-source users worldwide could be at risk until verified updates are available, making dependency management a pressing issue.
+
+— via CSO Online</description>
+    </item>
+    <item>
+      <title>Wisevoter: FIDO Alliance Pursues Phone Number Verification Standard</title>
+      <link>https://fidoalliance.org/wisevoter-fido-alliance-pursues-phone-number-verification-standard/</link>
+      <guid isPermaLink="false">identitybrief-8552277c6cea6aee</guid>
+      <pubDate>Mon, 07 Dec 2026 15:22:53 +0000</pubDate>
+      <category>auth</category>
+      <description>FIDO Alliance is setting up standards for stronger, privacy-focused phone number verification. This taps into improved identity verification without relying on traditional SMS codes. Implementation could lag if not widely accepted across device platforms and regions.
+
+— via FIDO Alliance</description>
+    </item>
+    <item>
+      <title>HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack</title>
+      <link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link>
+      <guid isPermaLink="false">identitybrief-8ca80c056943778e</guid>
+      <pubDate>Tue, 08 Dec 2026 08:48:17 +0000</pubDate>
+      <category>auth</category>
+      <description>HashiCorp advises users to avoid automatic upgrades of key products post-breach. This response highlights the importance of consumer caution in light of potentially compromised updates. Users face the downside of halted advancements, pressing firms to manually verify before deploying changes.
+
+— via The Hacker News</description>
+    </item>
+    <item>
+      <title>Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’</title>
+      <link>https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202</link>
+      <guid isPermaLink="false">identitybrief-7414f706efa5c9c8</guid>
+      <pubDate>Tue, 08 Dec 2026 07:53:55 +0000</pubDate>
+      <category>breach</category>
+      <description>A supermarket chain in Australia halted online services after spotting more extensive criminal activity post-breach. This cautious approach highlights the potential for undisclosed data access. The decision disrupts both customer service and could indicate more underlying vulnerabilities.
+
+— via The Register Security</description>
+    </item>
+    <item>
+      <title>Evaluating the Usability of Password Managers in Virtual Reality</title>
+      <link>http://arxiv.org/abs/2612.11220v1</link>
+      <guid isPermaLink="false">identitybrief-51f5aab5fd9c3393</guid>
+      <pubDate>Mon, 07 Dec 2026 14:48:54 +0000</pubDate>
+      <category>research</category>
+      <description>Research on password managers in VR indicates usability issues. As VR becomes more prevalent, ensuring secure, convenient authentication methods is crucial. But, the current technological limitations hinder wide adoption across VR platforms.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Runtime Authorization: Where the Seven Laws of Privilege Meet</title>
+      <link>https://delinea.com/blog/runtime-authorization-where-the-seven-laws-of-privilege-meet</link>
+      <guid isPermaLink="false">identitybrief-fc5e5342b58fafe7</guid>
+      <pubDate>Tue, 08 Dec 2026 12:59:59 +0000</pubDate>
+      <category>iam</category>
+      <description>A blog post discusses merging runtime authorization with privilege management laws. This could refine security for administrative operations via contextual steps. Yet, it implies a demand for deeper technical guidance to successfully integrate these practices in real-time environments.
+
+— via Delinea</description>
+    </item>
+    <item>
       <title>Mixpanel Resets Credentials in Response to Cyberattack</title>
       <link>https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/</link>
       <guid isPermaLink="false">identitybrief-4aba7db93adf2951</guid>
@@ -1362,145 +1502,5 @@
       <description>The EU acknowledged a cyber attack that compromised personal data from the European Commission. This serves as a reminder of the vulnerabilities within major organizational systems, even at high levels. The catch: Stolen data could have far-reaching implications, affecting trust and privacy.
 
 — via Identity Week</description>
-    </item>
-    <item>
-      <title>Kazakhstan shares blueprint for scaling national digital trust</title>
-      <link>https://identityweek.net/kazakhstan-shares-blueprint-for-scaling-national-digital-trust/</link>
-      <guid isPermaLink="false">identitybrief-f8676e1a40db0586</guid>
-      <pubDate>Thu, 26 Nov 2026 12:53:29 +0000</pubDate>
-      <category>iam</category>
-      <description>Kazakhstan shares its digital trust framework, focusing on secure PKI and cross-border identity solutions. This sets a notable precedent for digital identity trust. The catch: Only applicable if geopolitical factors and international cooperation align.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls</title>
-      <link>https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html</link>
-      <guid isPermaLink="false">identitybrief-27c41b73faa55f9a</guid>
-      <pubDate>Thu, 26 Nov 2026 10:57:55 +0000</pubDate>
-      <category>breach</category>
-      <description>A report on phishing kits reports which ones most effectively bypass email and web security. Understanding these kits can help teams better anticipate and block attacks. The catch: Security measures must continuously evolve to stay ahead as phishing kits also get more sophisticated.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>A comprehensive survey of deep face verification systems adversarial attacks and defense strategies</title>
-      <link>http://arxiv.org/abs/2611.33231v1</link>
-      <guid isPermaLink="false">identitybrief-83e05bc6f9c859c1</guid>
-      <pubDate>Tue, 24 Nov 2026 10:38:27 +0000</pubDate>
-      <category>research</category>
-      <description>A survey discusses the vulnerabilities of face verification systems to adversarial attacks. It emphasizes the need for robust defenses against increasingly clever attack methods. The catch: Implementing defenses against adversarial threats can be complex and resource-intensive.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Microsoft 365 Backup Introduces Premium Entra ID Backups</title>
-      <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVmNYSzNibjBFS18xTW9nTGx6bk11VDM4Vi1BS1Q3RE5oeVBXVC1Ra01zRHJodmFlMWpTQzJtMmNtT1h0QWRvRkctdHdVUDdRaTd4dmlIc0Z3Tzd1UWhiLWVwSlBzWHYtVFFacXpNemttc3pxZ1JsbDQ3Nnl1OE93dGptdndPd0tZTWZyUTNhSVNlZjFWSVNGQTUxRVB0X2kxMXdiLWRycXRaSThHWW1Vc3F4TkRyNld4WDlrNDlrT21IUUVjVkJ5eE03WVJubkJWRjZFcnQ0THFRdw?oc=5</link>
-      <guid isPermaLink="false">identitybrief-295bc23cb572c14b</guid>
-      <pubDate>Thu, 26 Nov 2026 21:59:22 +0000</pubDate>
-      <category>iam</category>
-      <description>Microsoft 365 now offers premium backups for Entra ID. This enhancement can benefit organizations relying heavily on Microsoft services for identity management. The catch: The added features might come with premium pricing, altering budget allocations.
-
-— via Microsoft Entra</description>
-    </item>
-    <item>
-      <title>More than 4,400 malicious domains are waiting for holiday shoppers</title>
-      <link>https://www.helpnetsecurity.com/2026/11/26/fortinet-holiday-shopping-cyber-threats-report/</link>
-      <guid isPermaLink="false">identitybrief-8b7022f6e9946843</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:53 +0000</pubDate>
-      <category>fraud</category>
-      <description>Cybercriminals have prepped over 4,400 malicious domains targeting holiday shoppers. These fraudulent sites aim to hijack accounts and commit payment fraud, particularly given the uptick in online shopping. The immediate challenge is identifying and blocking these domains before they cause customer harm.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>Shufti Fraud Hub exposes suspicious links between seemingly legitimate accounts</title>
-      <link>https://www.helpnetsecurity.com/2026/11/25/shufti-fraud-hub/</link>
-      <guid isPermaLink="false">identitybrief-1c9f606d62f0b3cf</guid>
-      <pubDate>Wed, 25 Nov 2026 14:45:00 +0000</pubDate>
-      <category>fraud</category>
-      <description>Shufti's new Fraud Hub identifies suspicious links among seemingly legitimate accounts. This offers a way to detect complex fraud networks that standalone checks might miss. Yet, its effectiveness depends on the deployment across diverse datasets to truly uncover underlying fraud patterns.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>Philippines extends $40M digital ID tender, giving challengers more time to compete</title>
-      <link>https://www.biometricupdate.com/202611/philippines-extends-40m-digital-id-tender-giving-challengers-more-time-to-compete</link>
-      <guid isPermaLink="false">identitybrief-930e713c69b2ecca</guid>
-      <pubDate>Wed, 25 Nov 2026 18:39:50 +0000</pubDate>
-      <category>did</category>
-      <description>The Philippines extended its digital ID modernization tender, increasing competition. This could accelerate digital identity infrastructure improvements, essential for robust citizen services and identification. Budget constraints and multi-vendor integration pose ongoing challenges.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Sri Lanka’s digital ID could unlock credit for rural entrepreneurs</title>
-      <link>https://www.biometricupdate.com/202611/sri-lankas-digital-id-could-unlock-credit-for-rural-entrepreneurs</link>
-      <guid isPermaLink="false">identitybrief-b7d9a0e5c8bc428a</guid>
-      <pubDate>Wed, 25 Nov 2026 18:35:52 +0000</pubDate>
-      <category>did</category>
-      <description>Sri Lanka’s digital ID aims to enhance credit access for rural entrepreneurs. The initiative seeks to overcome information barriers that limit traditional lending. The transformation relies on successful nationwide implementation and standard trust in digital ID verification.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Switzerland awards $5.3M deepfake detection contract to secure digital ID rollout</title>
-      <link>https://www.biometricupdate.com/202611/switzerland-awards-5-3m-deepfake-detection-contract-to-secure-digital-id-rollout</link>
-      <guid isPermaLink="false">identitybrief-cafd51e953b3729e</guid>
-      <pubDate>Wed, 25 Nov 2026 16:09:17 +0000</pubDate>
-      <category>did</category>
-      <description>Switzerland awarded a contract for a deepfake detection tool to bolster digital ID security. Protecting identity verification from synthetic identities addresses AI-driven impersonation risks. Completing this integration swiftly is critical, as debates about digital ID usage continue.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>It's a Bot World. We're Just Living in It</title>
-      <link>https://www.darkreading.com/cyber-risk/bot-world-just-living</link>
-      <guid isPermaLink="false">identitybrief-df1715b602594640</guid>
-      <pubDate>Wed, 25 Nov 2026 15:20:27 +0000</pubDate>
-      <category>iam</category>
-      <description>Bot presence in online spaces is overwhelming security measures designed for legitimate user access. The solution calls for equal management of human and machine access privileges. Realistically, adapting systems quickly to balance security with usability remains difficult.
-
-— via Dark Reading</description>
-    </item>
-    <item>
-      <title>10 new speakers join Identity Week Europe (Save €1,800 before Friday)</title>
-      <link>https://identityweek.net/10-new-speakers-join-identity-week-europe-save-e1800-before-friday/</link>
-      <guid isPermaLink="false">identitybrief-c062b2053c09c48b</guid>
-      <pubDate>Wed, 25 Nov 2026 15:12:19 +0000</pubDate>
-      <category>iam</category>
-      <description>Identity Week Europe expands with new speakers across industries discussing identity innovation. This gathering provides insights into the latest trends and challenges in digital identity. While diverse, actionable outcomes will depend on actual collaboration post-event.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>DIF Newsletter #67</title>
-      <link>https://blog.identity.foundation/dif-newsletter-67/</link>
-      <guid isPermaLink="false">identitybrief-27069403029f2033</guid>
-      <pubDate>Wed, 25 Nov 2026 17:14:21 +0000</pubDate>
-      <category>did</category>
-      <description>The DIF updates include new leadership and advancements in decentralized identity. This can influence how identities are managed without centralized control, offering potential resilience against common hacks. However, practical deployment remains limited to experimental and niche applications.
-
-— via DIF</description>
-    </item>
-    <item>
-      <title>1Password breached through hijacked employee GitHub account, customer names and emails stolen</title>
-      <link>https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/</link>
-      <guid isPermaLink="false">identitybrief-13824bb854506faa</guid>
-      <pubDate>Thu, 26 Nov 2026 08:42:32 +0000</pubDate>
-      <category>breach</category>
-      <description>1Password was breached via an employee's GitHub account, exposing user names and emails. This incident stresses the importance of protecting developer platforms which can serve as entry points for breaches. The limitation is that customer passwords remain secure, but associated risks with exposure of personal data persist.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>Broadcom issues fixes for 23 new VMware flaws, three critical</title>
-      <link>https://www.csoonline.com/article/4253329/broadcom-issues-fixes-for-23-new-vmware-flaws-three-critical.html</link>
-      <guid isPermaLink="false">identitybrief-bbb72fca8fae3324</guid>
-      <pubDate>Wed, 25 Nov 2026 20:07:57 +0000</pubDate>
-      <category>breach</category>
-      <description>Broadcom announced critical fixes for VMware vulnerabilities, including an authentication bypass. This patch is vital for securing infrastructure against unauthorized access. Immediate patching is crucial, yet coordination around update deployment may delay full protection.
-
-— via CSO Online</description>
     </item>
 </channel></rss>
