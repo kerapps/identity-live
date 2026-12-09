@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/identity-live</link>
   <description>Signal for identity &amp; access leaders</description>
     <item>
+      <title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
+      <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
+      <guid isPermaLink="false">identitybrief-a586296066ed82f4</guid>
+      <pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
+      <category>fraud</category>
+      <description>2026's social engineering attacks exposed gaps in identity verification inside organizations, particularly with imposters targeting IT support. This highlights that identity security isn't just about technology; it's also about user education and processes. The piece is sponsored by a software vendor, so its recommendations may not be neutral.
+
+— via BleepingComputer</description>
+    </item>
+    <item>
+      <title>Transmit Security brings real-time AI agent authorization to existing CIAM stacks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/</link>
+      <guid isPermaLink="false">identitybrief-dc3fac1fc7cfd9fb</guid>
+      <pubDate>Wed, 09 Dec 2026 11:55:32 +0000</pubDate>
+      <category>auth</category>
+      <description>Transmit Security has launched a tool to authorize AI agents in real-time across existing CIAM stacks. It integrates with top CDNs to enforce policy checks and thwart unauthorized AI interactions, protecting sensitive data. Caveat: it requires deployment and collaboration with platform services, which can complicate initial setups.
+
+— via Help Net Security</description>
+    </item>
+    <item>
+      <title>Australia Post Data Breach Impacts 5.3 Million People</title>
+      <link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
+      <guid isPermaLink="false">identitybrief-aa669bd6cb47fae2</guid>
+      <pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
+      <category>breach</category>
+      <description>A data breach at Australia Post exposed the personal, contact, and employment details of 5.3 million individuals. No financial data was compromised, but it stresses the importance of protecting all types of PII. The recovery focus is on system upgrades and better monitoring, but personal details once out can be hard to secure.
+
+— via SecurityWeek</description>
+    </item>
+    <item>
+      <title>Japanese opposition party discloses data breach affecting hundreds of members</title>
+      <link>https://therecord.media/japan-cyberattack-political-party</link>
+      <guid isPermaLink="false">identitybrief-9cd4fda4254e3f64</guid>
+      <pubDate>Wed, 09 Dec 2026 13:45:00 +0000</pubDate>
+      <category>breach</category>
+      <description>A breach at Japan’s opposition party exposed personal data of nearly 900 members through a new membership system flaw. This incident demonstrates how vulnerabilities in recently implemented systems can be exploited. The lesson here is the critical need for rigorous security testing in new deployments.
+
+— via The Record</description>
+    </item>
+    <item>
+      <title>Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</link>
+      <guid isPermaLink="false">identitybrief-ab2a22e24058a89e</guid>
+      <pubDate>Wed, 09 Dec 2026 12:17:15 +0000</pubDate>
+      <category>iam</category>
+      <description>Red Hat AI 3.6 adds features to manage autonomous agents with strict access controls. This update reinforces governance over AI tools, ensuring safer operational environments. But, like all updates, it demands deliberate configuration and monitoring for effective use.
+
+— via Help Net Security</description>
+    </item>
+    <item>
+      <title>NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET</title>
+      <link>https://www.slcyber.io/research/nemesiis</link>
+      <guid isPermaLink="false">identitybrief-97f03f00715b4d59</guid>
+      <pubDate>Tue, 08 Dec 2026 20:40:56 +0000</pubDate>
+      <category>auth</category>
+      <description>A new exploit called NemesIIS enables remote code execution on Microsoft IIS and ASP.NET servers without needing prior authentication. This poses a serious threat as attackers can gain full control of servers, potentially leading to data breaches or service disruptions. The catch: fixing this depends entirely on Microsoft rolling out a patch, which administrators must apply immediately.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>OpenID Foundation joins child protection and age assurance panel at the SEDI Summit</title>
+      <link>https://openid.net/openid-foundation-joins-child-protection-and-age-assurance-panel-at-the-sedi-summit/</link>
+      <guid isPermaLink="false">identitybrief-cab15f9f1bb0bd2a</guid>
+      <pubDate>Tue, 08 Dec 2026 19:24:23 +0000</pubDate>
+      <category>did</category>
+      <description>The OpenID Foundation joined a panel discussing child protection and age assurance at the SEDI Summit. This involvement signals a serious step toward ethically managing digital identities of minors. However, these discussions are primarily at a policy level and may take time to translate into actionable solutions.
+
+— via OpenID Foundation</description>
+    </item>
+    <item>
+      <title>Webinar: MAIRE’s Journey to Passwordless and Phishing-Resistant Authentication, Unifying Digital and Physical Identity</title>
+      <link>https://fidoalliance.org/webinar-maires-journey-to-passwordless-and-phishing-resistant-authentication-unifying-digital-and-physical-identity/</link>
+      <guid isPermaLink="false">identitybrief-066221876f089f48</guid>
+      <pubDate>Tue, 08 Dec 2026 15:45:20 +0000</pubDate>
+      <category>fraud</category>
+      <description>A webinar on MAIRE's journey to passwordless authentication shows trends in unifying digital and physical identities. This reveals how organizations are integrating modern identity solutions to reduce risks from phishing. Note that it's a webinar, useful for educational purposes but not a direct product announcement.
+
+— via FIDO Alliance</description>
+    </item>
+    <item>
+      <title>Securing AI agents: MCP interoperability results at Gartner</title>
+      <link>https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/</link>
+      <guid isPermaLink="false">identitybrief-be8a240cb740c454</guid>
+      <pubDate>Tue, 08 Dec 2026 14:29:23 +0000</pubDate>
+      <category>auth</category>
+      <description>The OpenID Foundation reported interoperability success for securing AI agents with Model Context Protocol (MCP) at Gartner. It marks progress in standardizing secure AI interactions, crucial as AI becomes integrated into identity management. However, widespread adoption depends on consistent standard development across the industry.
+
+— via OpenID Foundation</description>
+    </item>
+    <item>
+      <title>LawfulRAT turns your Mac into a hidden remote workstation</title>
+      <link>https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html</link>
+      <guid isPermaLink="false">identitybrief-093ad32d8392ea1c</guid>
+      <pubDate>Wed, 09 Dec 2026 11:27:09 +0000</pubDate>
+      <category>breach</category>
+      <description>A new Trojan named LawfulRAT targets Mac users, disguised as a TradingView installer to steal credentials and control systems. Such malware exploits human error more than technical flaws, signaling a need for heightened user awareness and solid endpoint protection. Be aware: it's specifically targeting Mac environments in this instance.
+
+— via CSO Online</description>
+    </item>
+    <item>
+      <title>Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses</title>
+      <link>https://www.csoonline.com/article/4258449/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html</link>
+      <guid isPermaLink="false">identitybrief-41a490b2941c18fc</guid>
+      <pubDate>Wed, 09 Dec 2026 11:01:14 +0000</pubDate>
+      <category>auth</category>
+      <description>Over 3,500 GitHub repos have been used to distribute malware by manipulating popular metrics. This is a clear vulnerability in supply chain defenses, highlighting the risks involved with unvetted third-party code usage. Organizations should tighten code audit processes to limit exposure from these attacks.
+
+— via CSO Online</description>
+    </item>
+    <item>
+      <title>Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks</title>
+      <link>https://www.csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html</link>
+      <guid isPermaLink="false">identitybrief-3e0063800cd5a6c1</guid>
+      <pubDate>Wed, 09 Dec 2026 08:27:47 +0000</pubDate>
+      <category>iam</category>
+      <description>Palo Alto Networks continues its strategic acquisitions to handle AI risks within cybersecurity. This suggests a trend towards integrating AI solutions into broader security platforms. However, these moves seem profit-driven and might not immediately translate into tangible security benefits.
+
+— via CSO Online</description>
+    </item>
+    <item>
+      <title>Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2</title>
+      <link>http://arxiv.org/abs/2612.13614v1</link>
+      <guid isPermaLink="false">identitybrief-2bef5f285e5692d2</guid>
+      <pubDate>Tue, 08 Dec 2026 18:04:59 +0000</pubDate>
+      <category>research</category>
+      <description>Researchers present Heimdal, a PII masking model outperforming existing privacy filters. It's a promising step in protecting personal data with advanced language models. However, the model's effectiveness is benchmark-dependent and may vary in practical, varied data environments.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>The Role of Hardware-Backed Keys in Digital Identity</title>
+      <link>https://blog.spruceid.com/the-role-of-hardware-backed-keys-in-digital-identity/</link>
+      <guid isPermaLink="false">identitybrief-c3c5a0d778edbaf3</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
+      <category>did</category>
+      <description>A discussion on hardware-backed keys indicates they offer robust security for digital identities compared to software-only solutions. This can be especially critical for government identity initiatives requiring high assurance. Yet, hardware reliance can be costly and challenging to scale.
+
+— via Spruce ID</description>
+    </item>
+    <item>
       <title>EU citizens to present social security documents digitally in EU Wallet</title>
       <link>https://identityweek.net/eu-citizens-to-present-social-security-documents-digitally-in-eu-wallet/</link>
       <guid isPermaLink="false">identitybrief-34a98637ddeef62c</guid>
@@ -1362,145 +1502,5 @@
       <description>The Hex Package Manager is warning users after hackers exploited a vulnerability. While there’s no evidence of data modification, the potential breach highlights the importance of securing package repositories. The absence of read-logging lingers as a security gap.
 
 — via SecurityWeek</description>
-    </item>
-    <item>
-      <title>VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation</title>
-      <link>https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html</link>
-      <guid isPermaLink="false">identitybrief-db22ce6bdf496569</guid>
-      <pubDate>Tue, 24 Nov 2026 13:28:26 +0000</pubDate>
-      <category>breach</category>
-      <description>VMware vCenter's new critical auth bypass flaw highlights ongoing security issues in virtual infrastructures. Essential patches have been released, but adoption speed is crucial. The flaw underscores risks faced by those reliant on robust directory services.
-
-— via The Hacker News</description>
-    </item>
-    <item>
-      <title>CrowdStrike buys missing network security piece in $43.9B Zscaler deal</title>
-      <link>https://www.csoonline.com/article/4252013/crowdstrike-buys-missing-network-security-piece-in-43-9b-zscaler-deal.html</link>
-      <guid isPermaLink="false">identitybrief-c3a277f8105802b3</guid>
-      <pubDate>Mon, 23 Nov 2026 11:56:27 +0000</pubDate>
-      <category>iam</category>
-      <description>CrowdStrike's massive acquisition of Zscaler aims to fortify endpoint to cloud security under zero-trust principles. This move could reshape how we view integrated security platforms. The scale of integration poses practical and operational challenges that can't be overlooked.
-
-— via CSO Online</description>
-    </item>
-    <item>
-      <title>Language models call themselves AI but do not favor AI over people</title>
-      <link>http://arxiv.org/abs/2611.33851v1</link>
-      <guid isPermaLink="false">identitybrief-a2b628af61b8131a</guid>
-      <pubDate>Wed, 25 Nov 2026 06:25:41 +0000</pubDate>
-      <category>research</category>
-      <description>Research suggests language models don’t inherently favor AI over people despite operating within AI frameworks. This finding challenges assumptions about AI biases and inter-AI dynamics. The experiments, while intriguing, point to complexities in interpreting AI behaviors.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Des vitrines aux agents d’IA : la prochaine évolution du commerce de détail</title>
-      <link>https://auth0.com/blog/fr-secure-agentic-commerce-interactions-auth0-auth-mcp/</link>
-      <guid isPermaLink="false">identitybrief-b7697e5803116204</guid>
-      <pubDate>Fri, 27 Nov 2026 17:56:00 +0000</pubDate>
-      <category>iam</category>
-      <description>Auth0 discusses securing AI-driven commerce, intertwined with its MCP framework. Emphasizing the need for robust agentic interactions may resonate with digital retailers. However, it's fundamentally a pitch for Auth0's particular authentication services.
-
-— via Auth0</description>
-    </item>
-    <item>
-      <title>100,000 Potentially Impacted by Colorado Data Breach</title>
-      <link>https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</link>
-      <guid isPermaLink="false">identitybrief-115a544701a66f7a</guid>
-      <pubDate>Fri, 27 Nov 2026 09:30:54 +0000</pubDate>
-      <category>did</category>
-      <description>A breach in the myColorado app exposed user-uploaded data, affecting potentially 100,000 people. This highlights the vulnerabilities in digital ID and document storage systems. The catch: Resolving such breaches involves lengthy investigations and legal processes, which can delay user notifications.
-
-— via SecurityWeek</description>
-    </item>
-    <item>
-      <title>In 2027, “the agent did it” stops being an excuse</title>
-      <link>https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/</link>
-      <guid isPermaLink="false">identitybrief-4095c2b866b97901</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:14 +0000</pubDate>
-      <category>iam</category>
-      <description>SailPoint predicts that AI agent accountability will become crucial by 2027, with increased pressure from regulators and insurers. This means identity security controls for AI will need to catch up significantly. The catch is that currently, only 2% of organizations have those controls in place, indicating a massive lag.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>Flight Centre Travel Group warns of customer data breach involving some passport details</title>
-      <link>https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/</link>
-      <guid isPermaLink="false">identitybrief-fe1878ce19960b52</guid>
-      <pubDate>Fri, 27 Nov 2026 09:31:44 +0000</pubDate>
-      <category>breach</category>
-      <description>Flight Centre Travel Group has experienced a data breach affecting some customers' personal information, including passport details. This underscores the importance of securing third-party booking systems. The catch: The investigation is ongoing, meaning further details and potentially more affected data might emerge.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>GOV.UK One Login keeps iProov biometrics, liveness in deal worth up to £45M</title>
-      <link>https://www.biometricupdate.com/202611/gov-uk-one-login-keeps-iproov-biometrics-liveness-in-deal-worth-up-to-45m</link>
-      <guid isPermaLink="false">identitybrief-fb699b19889d4c6a</guid>
-      <pubDate>Thu, 26 Nov 2026 18:28:29 +0000</pubDate>
-      <category>fraud</category>
-      <description>The UK government has commissioned iProov for GOV.UK One Login's biometric verification, including facial recognition and liveness checks. This move aims to enhance secure access via biometrics for public services. The catch: The project relies on subcontractors for document checks, which could complicate integrations.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Fake paid expert interviews impersonate brands to steal Google logins</title>
-      <link>https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/</link>
-      <guid isPermaLink="false">identitybrief-140aa94294628529</guid>
-      <pubDate>Thu, 26 Nov 2026 17:15:27 +0000</pubDate>
-      <category>breach</category>
-      <description>A phishing campaign is impersonating brands to steal Google and Okta credentials. This highlights the need for vigilance against sophisticated phishing methods. The catch: These attacks are successful because they pass through existing security controls, indicating a potential need to update detection mechanisms.
-
-— via BleepingComputer</description>
-    </item>
-    <item>
-      <title>NIST facial recognition identification tests reopen with new entry rules</title>
-      <link>https://www.biometricupdate.com/202611/nist-facial-recognition-identification-tests-reopen-with-new-entry-rules</link>
-      <guid isPermaLink="false">identitybrief-25f82b10ea1967ac</guid>
-      <pubDate>Thu, 26 Nov 2026 20:47:53 +0000</pubDate>
-      <category>auth</category>
-      <description>NIST reopens its facial recognition testing program, with updated technical and policy changes. This could lead to more robust facial recognition standards. The catch: Participation requires compliance with new entry rules, which can be a barrier for smaller players.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Toss takes face payments to self-service kiosks</title>
-      <link>https://www.biometricupdate.com/202611/toss-takes-face-payments-to-self-service-kiosks</link>
-      <guid isPermaLink="false">identitybrief-9ba6104b153b3277</guid>
-      <pubDate>Thu, 26 Nov 2026 17:03:38 +0000</pubDate>
-      <category>auth</category>
-      <description>Toss is introducing face-payment kiosks in South Korea, challenging dominant local payment systems. This expansion of biometric payment options might see broader adoption if successful. The catch: Significant market penetration may be limited due to existing competition and consumer adoption rates.
-
-— via Biometric Update</description>
-    </item>
-    <item>
-      <title>Super early bird discount ends midnight. Save €1,800 today!</title>
-      <link>https://identityweek.net/super-early-bird-discount-ends-midnight-save-e1800-today/</link>
-      <guid isPermaLink="false">identitybrief-9cd8531c549056d1</guid>
-      <pubDate>Fri, 27 Nov 2026 10:17:13 +0000</pubDate>
-      <category>iam</category>
-      <description>Identity Week is offering a discounted rate for its 2027 conference registration. This could be an opportunity to gain insights on emerging identity technologies. The catch: The discount ends today, so decisions need to be made quickly.
-
-— via Identity Week</description>
-    </item>
-    <item>
-      <title>Product showcase: Norton helps Claude users uncover the telltale signs of fraud</title>
-      <link>https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/</link>
-      <guid isPermaLink="false">identitybrief-eb4ace68efbbd1c3</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:59 +0000</pubDate>
-      <category>fraud</category>
-      <description>Norton integrates AI-based scam detection into Claude chatbots, helping users identify phishing attempts. This tool can be valuable in intercepting scams before they cause damage. The catch: Adoption requires user engagement, and it won't address scams that bypass chat channels.
-
-— via Help Net Security</description>
-    </item>
-    <item>
-      <title>EU hit by AI-assisted cyber campaign</title>
-      <link>https://identityweek.net/eu-hit-by-ai-assisted-cyber-campaign/</link>
-      <guid isPermaLink="false">identitybrief-6eb0f81f414aa473</guid>
-      <pubDate>Thu, 26 Nov 2026 14:48:06 +0000</pubDate>
-      <category>iam</category>
-      <description>The EU acknowledged a cyber attack that compromised personal data from the European Commission. This serves as a reminder of the vulnerabilities within major organizational systems, even at high levels. The catch: Stolen data could have far-reaching implications, affecting trust and privacy.
-
-— via Identity Week</description>
     </item>
 </channel></rss>
